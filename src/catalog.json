@@ -1,0 +1,3984 @@
+{
+  "words": [
+    {
+      "id": "words-001",
+      "label": "うさぎ",
+      "reading": "うさぎ",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-002",
+      "label": "きつね",
+      "reading": "きつね",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-003",
+      "label": "たぬき",
+      "reading": "たぬき",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-004",
+      "label": "ぞう",
+      "reading": "ぞう",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-005",
+      "label": "きりん",
+      "reading": "きりん",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-006",
+      "label": "しまうま",
+      "reading": "しまうま",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-007",
+      "label": "ぱんだ",
+      "reading": "ぱんだ",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-008",
+      "label": "いるか",
+      "reading": "いるか",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-009",
+      "label": "くじら",
+      "reading": "くじら",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-010",
+      "label": "つばめ",
+      "reading": "つばめ",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-011",
+      "label": "すずめ",
+      "reading": "すずめ",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-012",
+      "label": "ふくろう",
+      "reading": "ふくろう",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-013",
+      "label": "ぺんぎん",
+      "reading": "ぺんぎん",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-014",
+      "label": "かめ",
+      "reading": "かめ",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-015",
+      "label": "かえる",
+      "reading": "かえる",
+      "category": "動物",
+      "variants": 6
+    },
+    {
+      "id": "words-016",
+      "label": "ひまわり",
+      "reading": "ひまわり",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-017",
+      "label": "さくら",
+      "reading": "さくら",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-018",
+      "label": "たんぽぽ",
+      "reading": "たんぽぽ",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-019",
+      "label": "あさがお",
+      "reading": "あさがお",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-020",
+      "label": "あじさい",
+      "reading": "あじさい",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-021",
+      "label": "すみれ",
+      "reading": "すみれ",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-022",
+      "label": "もみじ",
+      "reading": "もみじ",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-023",
+      "label": "いちょう",
+      "reading": "いちょう",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-024",
+      "label": "たけ",
+      "reading": "たけ",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-025",
+      "label": "つくし",
+      "reading": "つくし",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-026",
+      "label": "どんぐり",
+      "reading": "どんぐり",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-027",
+      "label": "まつぼっくり",
+      "reading": "まつぼっくり",
+      "category": "植物",
+      "variants": 6
+    },
+    {
+      "id": "words-028",
+      "label": "りんご",
+      "reading": "りんご",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-029",
+      "label": "みかん",
+      "reading": "みかん",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-030",
+      "label": "ばなな",
+      "reading": "ばなな",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-031",
+      "label": "ぶどう",
+      "reading": "ぶどう",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-032",
+      "label": "いちご",
+      "reading": "いちご",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-033",
+      "label": "すいか",
+      "reading": "すいか",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-034",
+      "label": "めろん",
+      "reading": "めろん",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-035",
+      "label": "もも",
+      "reading": "もも",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-036",
+      "label": "さくらんぼ",
+      "reading": "さくらんぼ",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-037",
+      "label": "たまご",
+      "reading": "たまご",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-038",
+      "label": "おにぎり",
+      "reading": "おにぎり",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-039",
+      "label": "うどん",
+      "reading": "うどん",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-040",
+      "label": "そば",
+      "reading": "そば",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-041",
+      "label": "おすし",
+      "reading": "おすし",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-042",
+      "label": "てんぷら",
+      "reading": "てんぷら",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-043",
+      "label": "とうふ",
+      "reading": "とうふ",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-044",
+      "label": "だいこん",
+      "reading": "だいこん",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-045",
+      "label": "にんじん",
+      "reading": "にんじん",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-046",
+      "label": "かぼちゃ",
+      "reading": "かぼちゃ",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-047",
+      "label": "きゅうり",
+      "reading": "きゅうり",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-048",
+      "label": "じゃがいも",
+      "reading": "じゃがいも",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-049",
+      "label": "たまねぎ",
+      "reading": "たまねぎ",
+      "category": "食べ物",
+      "variants": 6
+    },
+    {
+      "id": "words-050",
+      "label": "時計",
+      "reading": "とけい",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-051",
+      "label": "鉛筆",
+      "reading": "えんぴつ",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-052",
+      "label": "消しゴム",
+      "reading": "けしごむ",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-053",
+      "label": "はさみ",
+      "reading": "はさみ",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-054",
+      "label": "手帳",
+      "reading": "てちょう",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-055",
+      "label": "電話",
+      "reading": "でんわ",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-056",
+      "label": "手袋",
+      "reading": "てぶくろ",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-057",
+      "label": "帽子",
+      "reading": "ぼうし",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-058",
+      "label": "靴下",
+      "reading": "くつした",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-059",
+      "label": "眼鏡",
+      "reading": "めがね",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-060",
+      "label": "茶碗",
+      "reading": "ちゃわん",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-061",
+      "label": "お箸",
+      "reading": "おはし",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-062",
+      "label": "水筒",
+      "reading": "すいとう",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-063",
+      "label": "鍵",
+      "reading": "かぎ",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-064",
+      "label": "鏡",
+      "reading": "かがみ",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-065",
+      "label": "枕",
+      "reading": "まくら",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-066",
+      "label": "毛布",
+      "reading": "もうふ",
+      "category": "日用品",
+      "variants": 6
+    },
+    {
+      "id": "words-067",
+      "label": "太陽",
+      "reading": "たいよう",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-068",
+      "label": "月",
+      "reading": "つき",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-069",
+      "label": "星",
+      "reading": "ほし",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-070",
+      "label": "雲",
+      "reading": "くも",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-071",
+      "label": "雨",
+      "reading": "あめ",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-072",
+      "label": "雪",
+      "reading": "ゆき",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-073",
+      "label": "風",
+      "reading": "かぜ",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-074",
+      "label": "虹",
+      "reading": "にじ",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-075",
+      "label": "雷",
+      "reading": "かみなり",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-076",
+      "label": "砂浜",
+      "reading": "すなはま",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-077",
+      "label": "山",
+      "reading": "やま",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-078",
+      "label": "川",
+      "reading": "かわ",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-079",
+      "label": "海",
+      "reading": "うみ",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-080",
+      "label": "森",
+      "reading": "もり",
+      "category": "自然",
+      "variants": 6
+    },
+    {
+      "id": "words-081",
+      "label": "自転車",
+      "reading": "じてんしゃ",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-082",
+      "label": "自動車",
+      "reading": "じどうしゃ",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-083",
+      "label": "電車",
+      "reading": "でんしゃ",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-084",
+      "label": "地下鉄",
+      "reading": "ちかてつ",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-085",
+      "label": "新幹線",
+      "reading": "しんかんせん",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-086",
+      "label": "バス",
+      "reading": "ばす",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-087",
+      "label": "飛行機",
+      "reading": "ひこうき",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-088",
+      "label": "船",
+      "reading": "ふね",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-089",
+      "label": "ヘリコプター",
+      "reading": "へりこぷたー",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-090",
+      "label": "ロケット",
+      "reading": "ろけっと",
+      "category": "乗り物",
+      "variants": 6
+    },
+    {
+      "id": "words-091",
+      "label": "学校",
+      "reading": "がっこう",
+      "category": "場所",
+      "variants": 6
+    },
+    {
+      "id": "words-092",
+      "label": "図書館",
+      "reading": "としょかん",
+      "category": "場所",
+      "variants": 6
+    },
+    {
+      "id": "words-093",
+      "label": "公園",
+      "reading": "こうえん",
+      "category": "場所",
+      "variants": 6
+    },
+    {
+      "id": "words-094",
+      "label": "動物園",
+      "reading": "どうぶつえん",
+      "category": "場所",
+      "variants": 6
+    },
+    {
+      "id": "words-095",
+      "label": "水族館",
+      "reading": "すいぞくかん",
+      "category": "場所",
+      "variants": 6
+    },
+    {
+      "id": "words-096",
+      "label": "神社",
+      "reading": "じんじゃ",
+      "category": "場所",
+      "variants": 6
+    },
+    {
+      "id": "words-097",
+      "label": "駅",
+      "reading": "えき",
+      "category": "場所",
+      "variants": 6
+    },
+    {
+      "id": "words-098",
+      "label": "空港",
+      "reading": "くうこう",
+      "category": "場所",
+      "variants": 6
+    },
+    {
+      "id": "words-099",
+      "label": "温泉",
+      "reading": "おんせん",
+      "category": "場所",
+      "variants": 6
+    },
+    {
+      "id": "words-100",
+      "label": "体育館",
+      "reading": "たいいくかん",
+      "category": "場所",
+      "variants": 6
+    }
+  ],
+  "people": [
+    {
+      "id": "people-001",
+      "label": "聖徳太子",
+      "reading": "しょうとくたいし",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-002",
+      "label": "卑弥呼",
+      "reading": "ひみこ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-003",
+      "label": "蘇我馬子",
+      "reading": "そがのうまこ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-004",
+      "label": "聖武天皇",
+      "reading": "しょうむてんのう",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-005",
+      "label": "桓武天皇",
+      "reading": "かんむてんのう",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-006",
+      "label": "小野妹子",
+      "reading": "おののいもこ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-007",
+      "label": "中大兄皇子",
+      "reading": "なかのおおえのおうじ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-008",
+      "label": "鑑真",
+      "reading": "がんじん",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-009",
+      "label": "空海",
+      "reading": "くうかい",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-010",
+      "label": "最澄",
+      "reading": "さいちょう",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-011",
+      "label": "藤原道長",
+      "reading": "ふじわらのみちなが",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-012",
+      "label": "平清盛",
+      "reading": "たいらのきよもり",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-013",
+      "label": "源頼朝",
+      "reading": "みなもとのよりとも",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-014",
+      "label": "源義経",
+      "reading": "みなもとのよしつね",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-015",
+      "label": "北条政子",
+      "reading": "ほうじょうまさこ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-016",
+      "label": "足利尊氏",
+      "reading": "あしかがたかうじ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-017",
+      "label": "足利義満",
+      "reading": "あしかがよしみつ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-018",
+      "label": "織田信長",
+      "reading": "おだのぶなが",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-019",
+      "label": "豊臣秀吉",
+      "reading": "とよとみひでよし",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-020",
+      "label": "徳川家康",
+      "reading": "とくがわいえやす",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-021",
+      "label": "明智光秀",
+      "reading": "あけちみつひで",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-022",
+      "label": "武田信玄",
+      "reading": "たけだしんげん",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-023",
+      "label": "上杉謙信",
+      "reading": "うえすぎけんしん",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-024",
+      "label": "伊達政宗",
+      "reading": "だてまさむね",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-025",
+      "label": "真田幸村",
+      "reading": "さなだゆきむら",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-026",
+      "label": "宮本武蔵",
+      "reading": "みやもとむさし",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-027",
+      "label": "徳川吉宗",
+      "reading": "とくがわよしむね",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-028",
+      "label": "坂本龍馬",
+      "reading": "さかもとりょうま",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-029",
+      "label": "西郷隆盛",
+      "reading": "さいごうたかもり",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-030",
+      "label": "勝海舟",
+      "reading": "かつかいしゅう",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-031",
+      "label": "近藤勇",
+      "reading": "こんどういさみ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-032",
+      "label": "土方歳三",
+      "reading": "ひじかたとしぞう",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-033",
+      "label": "高杉晋作",
+      "reading": "たかすぎしんさく",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-034",
+      "label": "吉田松陰",
+      "reading": "よしだしょういん",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-035",
+      "label": "伊藤博文",
+      "reading": "いとうひろぶみ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-036",
+      "label": "渋沢栄一",
+      "reading": "しぶさわえいいち",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-037",
+      "label": "福沢諭吉",
+      "reading": "ふくざわゆきち",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-038",
+      "label": "津田梅子",
+      "reading": "つだうめこ",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-039",
+      "label": "ナポレオン",
+      "reading": "なぽれおん",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-040",
+      "label": "クレオパトラ",
+      "reading": "くれおぱとら",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-041",
+      "label": "リンカーン",
+      "reading": "りんかーん",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-042",
+      "label": "ガンジー",
+      "reading": "がんじー",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-043",
+      "label": "ジャンヌ・ダルク",
+      "reading": "じゃんぬだるく",
+      "category": "歴史",
+      "variants": 6
+    },
+    {
+      "id": "people-044",
+      "label": "野口英世",
+      "reading": "のぐちひでよ",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-045",
+      "label": "北里柴三郎",
+      "reading": "きたさとしばさぶろう",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-046",
+      "label": "湯川秀樹",
+      "reading": "ゆかわひでき",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-047",
+      "label": "山中伸弥",
+      "reading": "やまなかしんや",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-048",
+      "label": "ニュートン",
+      "reading": "にゅーとん",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-049",
+      "label": "アインシュタイン",
+      "reading": "あいんしゅたいん",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-050",
+      "label": "ガリレオ",
+      "reading": "がりれお",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-051",
+      "label": "ダーウィン",
+      "reading": "だーうぃん",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-052",
+      "label": "エジソン",
+      "reading": "えじそん",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-053",
+      "label": "キュリー夫人",
+      "reading": "きゅーりーふじん",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-054",
+      "label": "杉田玄白",
+      "reading": "すぎたげんぱく",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-055",
+      "label": "伊能忠敬",
+      "reading": "いのうただたか",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-056",
+      "label": "ファーブル",
+      "reading": "ふぁーぶる",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-057",
+      "label": "ナイチンゲール",
+      "reading": "ないちんげーる",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-058",
+      "label": "コペルニクス",
+      "reading": "こぺるにくす",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-059",
+      "label": "パスカル",
+      "reading": "ぱすかる",
+      "category": "科学",
+      "variants": 6
+    },
+    {
+      "id": "people-060",
+      "label": "紫式部",
+      "reading": "むらさきしきぶ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-061",
+      "label": "清少納言",
+      "reading": "せいしょうなごん",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-062",
+      "label": "松尾芭蕉",
+      "reading": "まつおばしょう",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-063",
+      "label": "小林一茶",
+      "reading": "こばやしいっさ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-064",
+      "label": "与謝蕪村",
+      "reading": "よさぶそん",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-065",
+      "label": "正岡子規",
+      "reading": "まさおかしき",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-066",
+      "label": "夏目漱石",
+      "reading": "なつめそうせき",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-067",
+      "label": "森鷗外",
+      "reading": "もりおうがい",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-068",
+      "label": "芥川龍之介",
+      "reading": "あくたがわりゅうのすけ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-069",
+      "label": "太宰治",
+      "reading": "だざいおさむ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-070",
+      "label": "宮沢賢治",
+      "reading": "みやざわけんじ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-071",
+      "label": "樋口一葉",
+      "reading": "ひぐちいちよう",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-072",
+      "label": "与謝野晶子",
+      "reading": "よさのあきこ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-073",
+      "label": "川端康成",
+      "reading": "かわばたやすなり",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-074",
+      "label": "葛飾北斎",
+      "reading": "かつしかほくさい",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-075",
+      "label": "歌川広重",
+      "reading": "うたがわひろしげ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-076",
+      "label": "岡本太郎",
+      "reading": "おかもとたろう",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-077",
+      "label": "手塚治虫",
+      "reading": "てづかおさむ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-078",
+      "label": "宮崎駿",
+      "reading": "みやざきはやお",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-079",
+      "label": "黒澤明",
+      "reading": "くろさわあきら",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-080",
+      "label": "ピカソ",
+      "reading": "ぴかそ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-081",
+      "label": "ゴッホ",
+      "reading": "ごっほ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-082",
+      "label": "モネ",
+      "reading": "もね",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-083",
+      "label": "ダ・ヴィンチ",
+      "reading": "だゔぃんち",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-084",
+      "label": "シェイクスピア",
+      "reading": "しぇいくすぴあ",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-085",
+      "label": "モーツァルト",
+      "reading": "もーつぁると",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-086",
+      "label": "ベートーヴェン",
+      "reading": "べーとーゔぇん",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-087",
+      "label": "ショパン",
+      "reading": "しょぱん",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-088",
+      "label": "バッハ",
+      "reading": "ばっは",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-089",
+      "label": "チャイコフスキー",
+      "reading": "ちゃいこふすきー",
+      "category": "文学・芸術",
+      "variants": 6
+    },
+    {
+      "id": "people-090",
+      "label": "大谷翔平",
+      "reading": "おおたにしょうへい",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-091",
+      "label": "イチロー",
+      "reading": "いちろー",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-092",
+      "label": "王貞治",
+      "reading": "おうさだはる",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-093",
+      "label": "長嶋茂雄",
+      "reading": "ながしましげお",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-094",
+      "label": "松井秀喜",
+      "reading": "まついひでき",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-095",
+      "label": "羽生結弦",
+      "reading": "はにゅうゆづる",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-096",
+      "label": "浅田真央",
+      "reading": "あさだまお",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-097",
+      "label": "荒川静香",
+      "reading": "あらかわしずか",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-098",
+      "label": "吉田沙保里",
+      "reading": "よしださおり",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-099",
+      "label": "高橋尚子",
+      "reading": "たかはしなおこ",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-100",
+      "label": "北島康介",
+      "reading": "きたじまこうすけ",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-101",
+      "label": "大坂なおみ",
+      "reading": "おおさかなおみ",
+      "category": "スポーツ",
+      "variants": 6
+    },
+    {
+      "id": "people-102",
+      "label": "錦織圭",
+      "reading": "にしこりけい",
+      "category": "スポーツ",
+      "variants": 6
+    }
+  ],
+  "music": [
+    {
+      "id": "music-001",
+      "label": "きらきら星",
+      "credit": "フランス伝承曲（18世紀）",
+      "source": "https://www.loc.gov/resource/music.mussm-sm1879-02893/",
+      "notes": [
+        [
+          60,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          2.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          60,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-002",
+      "label": "さくらさくら",
+      "credit": "日本伝承曲（1888年刊）",
+      "source": "https://dl.ndl.go.jp/pid/857651",
+      "notes": [
+        [
+          69,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          71,
+          2.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          71,
+          2.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-003",
+      "label": "メリーさんのひつじ",
+      "credit": "アメリカ伝承曲（1868年刊）",
+      "source": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Radio-Programming/The-Book-of-World-Famous-Music-Fuld-3rd-1985.pdf",
+      "notes": [
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          2.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          62,
+          2.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          67,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-004",
+      "label": "ロンドン橋",
+      "credit": "イギリス伝承曲（19世紀以前）",
+      "source": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/traditional/childrens-songs/",
+      "notes": [
+        [
+          67,
+          1.5
+        ],
+        [
+          69,
+          0.5
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          67,
+          2.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          2.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          67,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-005",
+      "label": "フニクリ・フニクラ",
+      "credit": "ルイージ・デンツァ（1922年没、1880年刊）",
+      "source": "https://dl.bnnonline.it/handle/20.500.12113/1361",
+      "notes": [
+        [
+          74,
+          1.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          74,
+          1.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          75,
+          1.0
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          75,
+          0.5
+        ],
+        [
+          74,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-006",
+      "label": "グーチョキパーでなにつくろう",
+      "credit": "ジャン＝フィリップ・ラモーに帰属（1764年没、18世紀写本）",
+      "source": "https://imslp.org/wiki/Fr%C3%A8re_Jacques_(Rameau,_Jean-Philippe)",
+      "notes": [
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          67,
+          2.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          67,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-007",
+      "label": "ローロー・ローユアボート",
+      "credit": "エリファレット・オラム・ライト採譜（1881年刊）",
+      "source": "https://www.themorgan.org/music-manuscripts-and-printed-music/311191",
+      "notes": [
+        [
+          60,
+          1.5
+        ],
+        [
+          60,
+          1.5
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          0.5
+        ],
+        [
+          64,
+          1.5
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          0.5
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          67,
+          3.0
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          0.5
+        ],
+        [
+          60,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-008",
+      "label": "茶摘み",
+      "credit": "文部省唱歌（作曲者不詳、1912年刊）",
+      "source": "https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=14",
+      "notes": [
+        [
+          62,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          71,
+          1.5
+        ],
+        [
+          71,
+          0.5
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          74,
+          1.5
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          74,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-009",
+      "label": "ふじの山",
+      "credit": "文部省唱歌（作曲者不詳、1911年刊）",
+      "source": "https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=14",
+      "notes": [
+        [
+          67,
+          1.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          62,
+          0.5
+        ],
+        [
+          64,
+          2.0
+        ],
+        [
+          62,
+          1.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          62,
+          3.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-010",
+      "label": "アルプス一万尺",
+      "credit": "アメリカ伝承曲 Yankee Doodle（18世紀）",
+      "source": "https://www.loc.gov/item/2023806397/",
+      "notes": [
+        [
+          60,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          2.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          59,
+          2.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          59,
+          1.0
+        ],
+        [
+          55,
+          1.0
+        ],
+        [
+          57,
+          1.0
+        ],
+        [
+          59,
+          1.0
+        ],
+        [
+          60,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-011",
+      "label": "蛍の光",
+      "credit": "スコットランド伝承曲 Auld Lang Syne（18世紀）",
+      "source": "https://digital.nls.uk/special-collections-of-printed-music/archive/94571344",
+      "notes": [
+        [
+          55,
+          1.0
+        ],
+        [
+          60,
+          1.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          1.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          62,
+          0.5
+        ],
+        [
+          60,
+          1.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          3.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-012",
+      "label": "ローレライ",
+      "credit": "フリードリヒ・ジルヒャー（1860年没、1838年刊）",
+      "source": "https://imslp.org/wiki/Loreley_(Silcher,_Friedrich)",
+      "notes": [
+        [
+          70,
+          0.5
+        ],
+        [
+          70,
+          0.75
+        ],
+        [
+          72,
+          0.25
+        ],
+        [
+          70,
+          0.5
+        ],
+        [
+          75,
+          0.5
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          70,
+          1.5
+        ],
+        [
+          68,
+          1.0
+        ],
+        [
+          68,
+          0.5
+        ],
+        [
+          67,
+          0.75
+        ],
+        [
+          67,
+          0.25
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          63,
+          0.5
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          67,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-013",
+      "label": "アメイジング・グレイス",
+      "credit": "アメリカ伝承曲 New Britain（1835年刊）",
+      "source": "https://hymnary.org/tune/new_britain",
+      "notes": [
+        [
+          55,
+          1.0
+        ],
+        [
+          60,
+          2.0
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          64,
+          2.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          60,
+          2.0
+        ],
+        [
+          57,
+          1.0
+        ],
+        [
+          55,
+          2.0
+        ],
+        [
+          55,
+          1.0
+        ],
+        [
+          60,
+          2.0
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          64,
+          2.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          67,
+          3.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-014",
+      "label": "グリーンスリーブス",
+      "credit": "イギリス伝承曲（16世紀）",
+      "source": "https://imslp.org/wiki/Greensleeves_(Anonymous)",
+      "notes": [
+        [
+          57,
+          1.0
+        ],
+        [
+          60,
+          2.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.5
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          2.0
+        ],
+        [
+          59,
+          1.0
+        ],
+        [
+          55,
+          1.5
+        ],
+        [
+          57,
+          0.5
+        ],
+        [
+          59,
+          1.0
+        ],
+        [
+          60,
+          2.0
+        ],
+        [
+          57,
+          1.0
+        ],
+        [
+          57,
+          1.5
+        ],
+        [
+          56,
+          0.5
+        ],
+        [
+          57,
+          1.0
+        ],
+        [
+          59,
+          2.0
+        ],
+        [
+          56,
+          1.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-015",
+      "label": "聖しこの夜",
+      "credit": "フランツ・クサーヴァー・グルーバー（1863年没）",
+      "source": "https://www.stillenacht.at/en/text-and-music",
+      "notes": [
+        [
+          67,
+          1.5
+        ],
+        [
+          69,
+          0.5
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          3.0
+        ],
+        [
+          67,
+          1.5
+        ],
+        [
+          69,
+          0.5
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          3.0
+        ],
+        [
+          74,
+          2.0
+        ],
+        [
+          74,
+          1.0
+        ],
+        [
+          71,
+          3.0
+        ],
+        [
+          72,
+          2.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          67,
+          3.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-016",
+      "label": "ジングルベル",
+      "credit": "ジェームズ・ピアポント（1893年没）",
+      "source": "https://www.loc.gov/item/2023812429/",
+      "notes": [
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          2.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          2.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          4.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          2.0
+        ],
+        [
+          67,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-017",
+      "label": "もろびとこぞりて",
+      "credit": "ローウェル・メイソン（1872年没）",
+      "source": "https://hymnary.org/tune/antioch_mason",
+      "notes": [
+        [
+          72,
+          2.0
+        ],
+        [
+          71,
+          1.5
+        ],
+        [
+          69,
+          0.5
+        ],
+        [
+          67,
+          3.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          64,
+          2.0
+        ],
+        [
+          62,
+          2.0
+        ],
+        [
+          60,
+          3.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          3.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          71,
+          3.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          72,
+          4.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-018",
+      "label": "大きな古時計",
+      "credit": "ヘンリー・クレイ・ワーク（1884年没）",
+      "source": "https://www.loc.gov/item/2023825170/",
+      "notes": [
+        [
+          55,
+          1.0
+        ],
+        [
+          60,
+          1.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          1.5
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          67,
+          1.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          3.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-019",
+      "label": "おおスザンナ",
+      "credit": "スティーブン・フォスター（1864年没）",
+      "source": "https://www.loc.gov/item/2023801323/",
+      "notes": [
+        [
+          60,
+          0.5
+        ],
+        [
+          62,
+          0.5
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-020",
+      "label": "草競馬",
+      "credit": "スティーブン・フォスター（1864年没）",
+      "source": "https://www.loc.gov/item/2011564470/",
+      "notes": [
+        [
+          67,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          2.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          2.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          2.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          2.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-021",
+      "label": "歓喜の歌",
+      "credit": "ベートーヴェン（1827年没）",
+      "source": "https://imslp.org/wiki/Symphony_No.9,_Op.125_(Beethoven,_Ludwig_van)",
+      "notes": [
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          64,
+          1.5
+        ],
+        [
+          62,
+          0.5
+        ],
+        [
+          62,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-022",
+      "label": "エリーゼのために",
+      "credit": "ベートーヴェン（1827年没）",
+      "source": "https://imslp.org/wiki/F%C3%BCr_Elise,_WoO_59_(Beethoven,_Ludwig_van)",
+      "notes": [
+        [
+          76,
+          1.0
+        ],
+        [
+          75,
+          1.0
+        ],
+        [
+          76,
+          1.0
+        ],
+        [
+          75,
+          1.0
+        ],
+        [
+          76,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          74,
+          1.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          69,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          71,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          68,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          72,
+          3.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-023",
+      "label": "運命",
+      "credit": "ベートーヴェン（1827年没）",
+      "source": "https://imslp.org/wiki/Symphony_No.5,_Op.67_(Beethoven,_Ludwig_van)",
+      "notes": [
+        [
+          67,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          63,
+          5.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          62,
+          6.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-024",
+      "label": "トルコ行進曲",
+      "credit": "モーツァルト（1791年没）",
+      "source": "https://imslp.org/wiki/Piano_Sonata_No.11_in_A_major,_K.331_(Mozart,_Wolfgang_Amadeus)",
+      "notes": [
+        [
+          71,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          68,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          72,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          74,
+          1.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          76,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          77,
+          1.0
+        ],
+        [
+          76,
+          1.0
+        ],
+        [
+          75,
+          1.0
+        ],
+        [
+          76,
+          1.0
+        ],
+        [
+          83,
+          1.0
+        ],
+        [
+          81,
+          1.0
+        ],
+        [
+          80,
+          1.0
+        ],
+        [
+          81,
+          1.0
+        ],
+        [
+          83,
+          1.0
+        ],
+        [
+          81,
+          1.0
+        ],
+        [
+          80,
+          1.0
+        ],
+        [
+          81,
+          1.0
+        ],
+        [
+          84,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-025",
+      "label": "アイネ・クライネ・ナハトムジーク",
+      "credit": "モーツァルト（1791年没）",
+      "source": "https://imslp.org/wiki/Eine_kleine_Nachtmusik,_K.525_(Mozart,_Wolfgang_Amadeus)",
+      "notes": [
+        [
+          67,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          74,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          72,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          66,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          62,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-026",
+      "label": "カノン",
+      "credit": "パッヘルベル（1706年没）",
+      "source": "https://imslp.org/wiki/Canon_and_Gigue_in_D_major,_P.37_(Pachelbel,_Johann)",
+      "notes": [
+        [
+          78,
+          2.0
+        ],
+        [
+          76,
+          2.0
+        ],
+        [
+          74,
+          2.0
+        ],
+        [
+          73,
+          2.0
+        ],
+        [
+          71,
+          2.0
+        ],
+        [
+          69,
+          2.0
+        ],
+        [
+          71,
+          2.0
+        ],
+        [
+          73,
+          2.0
+        ],
+        [
+          74,
+          2.0
+        ],
+        [
+          73,
+          2.0
+        ],
+        [
+          71,
+          2.0
+        ],
+        [
+          69,
+          2.0
+        ],
+        [
+          67,
+          2.0
+        ],
+        [
+          66,
+          2.0
+        ],
+        [
+          67,
+          2.0
+        ],
+        [
+          64,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-027",
+      "label": "威風堂々",
+      "credit": "エドワード・エルガー（1934年没）",
+      "source": "https://imslp.org/wiki/Pomp_and_Circumstance_Marches,_Op.39_(Elgar,_Edward)",
+      "notes": [
+        [
+          60,
+          1.0
+        ],
+        [
+          65,
+          1.5
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          2.0
+        ],
+        [
+          65,
+          2.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          4.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-028",
+      "label": "結婚行進曲",
+      "credit": "フェリックス・メンデルスゾーン（1847年没）",
+      "source": "https://imslp.org/wiki/A_Midsummer_Night%27s_Dream,_Op.61_(Mendelssohn,_Felix)",
+      "notes": [
+        [
+          72,
+          1.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          72,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          76,
+          1.5
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          76,
+          1.0
+        ],
+        [
+          76,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          72,
+          1.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          77,
+          3.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-029",
+      "label": "別れの曲",
+      "credit": "フレデリック・ショパン（1849年没）",
+      "source": "https://imslp.org/wiki/%C3%89tudes,_Op.10_(Chopin,_Fr%C3%A9d%C3%A9ric)",
+      "notes": [
+        [
+          71,
+          2.0
+        ],
+        [
+          76,
+          3.0
+        ],
+        [
+          80,
+          1.0
+        ],
+        [
+          78,
+          2.0
+        ],
+        [
+          76,
+          2.0
+        ],
+        [
+          75,
+          2.0
+        ],
+        [
+          73,
+          2.0
+        ],
+        [
+          71,
+          3.0
+        ],
+        [
+          68,
+          1.0
+        ],
+        [
+          69,
+          2.0
+        ],
+        [
+          71,
+          2.0
+        ],
+        [
+          73,
+          2.0
+        ],
+        [
+          75,
+          2.0
+        ],
+        [
+          76,
+          4.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-030",
+      "label": "朝（ペール・ギュント）",
+      "credit": "エドヴァルド・グリーグ（1907年没）",
+      "source": "https://imslp.org/wiki/Peer_Gynt_Suite_No.1,_Op.46_(Grieg,_Edvard)",
+      "notes": [
+        [
+          68,
+          1.0
+        ],
+        [
+          66,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          66,
+          1.0
+        ],
+        [
+          68,
+          1.0
+        ],
+        [
+          66,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          66,
+          1.0
+        ],
+        [
+          68,
+          1.0
+        ],
+        [
+          73,
+          1.0
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          73,
+          1.0
+        ],
+        [
+          68,
+          1.0
+        ],
+        [
+          66,
+          1.0
+        ],
+        [
+          64,
+          4.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-031",
+      "label": "春の小川",
+      "credit": "岡野貞一（1941年没、1912年刊）",
+      "source": "https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=13",
+      "notes": [
+        [
+          64,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          60,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-032",
+      "label": "故郷（ふるさと）",
+      "credit": "岡野貞一（1941年没、1914年刊）",
+      "source": "https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=24",
+      "notes": [
+        [
+          65,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          65,
+          1.0
+        ],
+        [
+          67,
+          1.5
+        ],
+        [
+          69,
+          0.5
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          70,
+          1.0
+        ],
+        [
+          72,
+          2.0
+        ],
+        [
+          null,
+          1.0
+        ],
+        [
+          70,
+          1.0
+        ],
+        [
+          72,
+          1.0
+        ],
+        [
+          74,
+          1.0
+        ],
+        [
+          69,
+          1.5
+        ],
+        [
+          70,
+          0.5
+        ],
+        [
+          69,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          64,
+          1.0
+        ],
+        [
+          65,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-033",
+      "label": "朧月夜",
+      "credit": "岡野貞一（1941年没、1914年刊）",
+      "source": "https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=22",
+      "notes": [
+        [
+          64,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          60,
+          1.5
+        ],
+        [
+          62,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          69,
+          0.5
+        ],
+        [
+          67,
+          1.0
+        ],
+        [
+          62,
+          1.0
+        ],
+        [
+          64,
+          1.5
+        ],
+        [
+          60,
+          0.5
+        ],
+        [
+          62,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          64,
+          2.0
+        ]
+      ],
+      "variants": 4
+    },
+    {
+      "id": "music-034",
+      "label": "荒城の月",
+      "credit": "瀧廉太郎（1903年没、1901年刊）",
+      "source": "https://imslp.org/wiki/K%C5%8Dj%C5%8D_no_Tsuki_(Taki,_Rentar%C5%8D)",
+      "notes": [
+        [
+          66,
+          0.5
+        ],
+        [
+          66,
+          0.5
+        ],
+        [
+          71,
+          0.5
+        ],
+        [
+          73,
+          0.5
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          73,
+          0.5
+        ],
+        [
+          71,
+          1.0
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          66,
+          0.5
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          66,
+          1.0
+        ],
+        [
+          null,
+          1.0
+        ]
+      ],
+      "variants": 4
+    }
+  ]
+}

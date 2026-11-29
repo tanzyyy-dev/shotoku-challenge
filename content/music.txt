@@ -1,0 +1,34 @@
+きらきら星|フランス伝承曲（18世紀）|https://www.loc.gov/resource/music.mussm-sm1879-02893/|C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2
+さくらさくら|日本伝承曲（1888年刊）|https://dl.ndl.go.jp/pid/857651|A4 A4 B4:2 A4 A4 B4:2 A4 B4 C5 B4 A4 B4 A4 F4
+メリーさんのひつじ|アメリカ伝承曲（1868年刊）|https://www.worldradiohistory.com/BOOKSHELF-ARH/Radio-Programming/The-Book-of-World-Famous-Music-Fuld-3rd-1985.pdf|E4 D4 C4 D4 E4 E4 E4:2 D4 D4 D4:2 E4 G4 G4:2
+ロンドン橋|イギリス伝承曲（19世紀以前）|https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/traditional/childrens-songs/|G4:1.5 A4:.5 G4 F4 E4 F4 G4:2 D4 E4 F4:2 E4 F4 G4:2
+フニクリ・フニクラ|ルイージ・デンツァ（1922年没、1880年刊）|https://dl.bnnonline.it/handle/20.500.12113/1361|D5:1.5 C5:.5 R D5:1.5 C5:.5 R Eb5 D5:.5 C5 Eb5:.5 D5:2 R
+グーチョキパーでなにつくろう|ジャン＝フィリップ・ラモーに帰属（1764年没、18世紀写本）|https://imslp.org/wiki/Fr%C3%A8re_Jacques_(Rameau,_Jean-Philippe)|C4 D4 E4 C4 C4 D4 E4 C4 E4 F4 G4:2 E4 F4 G4:2
+ローロー・ローユアボート|エリファレット・オラム・ライト採譜（1881年刊）|https://www.themorgan.org/music-manuscripts-and-printed-music/311191|C4:1.5 C4:1.5 C4 D4:.5 E4:1.5 E4 D4:.5 E4 F4:.5 G4:3 C5:.5 C5:.5 C5:.5 G4:.5 G4:.5 G4:.5 E4:.5 E4:.5 E4:.5 C4:.5 C4:.5 C4:.5 G4 F4:.5 E4 D4:.5 C4:2
+茶摘み|文部省唱歌（作曲者不詳、1912年刊）|https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=14|D4 G4 A4 B4:1.5 B4:.5 B4 B4 D5:1.5 D5:.5 D5 B4 A4 G4 A4:2
+ふじの山|文部省唱歌（作曲者不詳、1911年刊）|https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=14|G4:1.5 G4:.5 A4 G4 E4 C4:.5 D4:.5 E4:2 D4:1.5 G4:.5 G4 F4:.5 E4:.5 D4:3
+アルプス一万尺|アメリカ伝承曲 Yankee Doodle（18世紀）|https://www.loc.gov/item/2023806397/|C4 C4 D4 E4 C4 E4 D4:2 C4 C4 D4 E4 C4 B3:2 C4 C4 D4 E4 F4 E4 D4 C4 B3 G3 A3 B3 C4:2
+蛍の光|スコットランド伝承曲 Auld Lang Syne（18世紀）|https://digital.nls.uk/special-collections-of-printed-music/archive/94571344|G3 C4:1.5 C4:.5 C4 E4 D4:1.5 C4:.5 D4 E4:.5 D4:.5 C4:1.5 C4:.5 E4 G4 A4:3
+ローレライ|フリードリヒ・ジルヒャー（1860年没、1838年刊）|https://imslp.org/wiki/Loreley_(Silcher,_Friedrich)|Bb4:.5 Bb4:.75 C5:.25 Bb4:.5 Eb5:.5 D5:.5 C5:.5 Bb4:1.5 Ab4 Ab4:.5 G4:.75 G4:.25 G4:.5 F4:.5 Eb4:.5 F4:.5 G4:2
+アメイジング・グレイス|アメリカ伝承曲 New Britain（1835年刊）|https://hymnary.org/tune/new_britain|G3 C4:2 E4:.5 C4:.5 E4:2 D4 C4:2 A3 G3:2 G3 C4:2 E4:.5 C4:.5 E4:2 D4 G4:3
+グリーンスリーブス|イギリス伝承曲（16世紀）|https://imslp.org/wiki/Greensleeves_(Anonymous)|A3 C4:2 D4 E4:1.5 F4:.5 E4 D4:2 B3 G3:1.5 A3:.5 B3 C4:2 A3 A3:1.5 G#3:.5 A3 B3:2 G#3
+聖しこの夜|フランツ・クサーヴァー・グルーバー（1863年没）|https://www.stillenacht.at/en/text-and-music|G4:1.5 A4:.5 G4 E4:3 G4:1.5 A4:.5 G4 E4:3 D5:2 D5 B4:3 C5:2 C5 G4:3
+ジングルベル|ジェームズ・ピアポント（1893年没）|https://www.loc.gov/item/2023812429/|E4 E4 E4:2 E4 E4 E4:2 E4 G4 C4 D4 E4:4 F4 F4 F4 F4 F4 E4 E4 E4 E4 D4 D4 E4 D4:2 G4:2
+もろびとこぞりて|ローウェル・メイソン（1872年没）|https://hymnary.org/tune/antioch_mason|C5:2 B4:1.5 A4:.5 G4:3 F4 E4:2 D4:2 C4:3 G4 A4:3 A4 B4:3 B4 C5:4
+大きな古時計|ヘンリー・クレイ・ワーク（1884年没）|https://www.loc.gov/item/2023825170/|G3 C4:1.5 C4:.5 D4 E4 F4:1.5 F4:.5 E4 F4 G4:1.5 G4:.5 A4 G4 E4 C4 D4:3
+おおスザンナ|スティーブン・フォスター（1864年没）|https://www.loc.gov/item/2023801323/|C4:.5 D4:.5 E4 G4 G4 A4 G4 E4 C4 D4 E4 E4 D4 C4 D4:2
+草競馬|スティーブン・フォスター（1864年没）|https://www.loc.gov/item/2011564470/|G4 G4 E4 G4 A4 G4 E4:2 E4 D4:2 E4 D4:2 G4 G4 E4 G4 A4 G4 E4:2 D4 C4 D4 E4 C4:2
+歓喜の歌|ベートーヴェン（1827年没）|https://imslp.org/wiki/Symphony_No.9,_Op.125_(Beethoven,_Ludwig_van)|E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2
+エリーゼのために|ベートーヴェン（1827年没）|https://imslp.org/wiki/F%C3%BCr_Elise,_WoO_59_(Beethoven,_Ludwig_van)|E5 D#5 E5 D#5 E5 B4 D5 C5 A4:2 R C4 E4 A4 B4:2 R E4 G#4 B4 C5:3
+運命|ベートーヴェン（1827年没）|https://imslp.org/wiki/Symphony_No.5,_Op.67_(Beethoven,_Ludwig_van)|G4 G4 G4 Eb4:5 R F4 F4 F4 D4:6
+トルコ行進曲|モーツァルト（1791年没）|https://imslp.org/wiki/Piano_Sonata_No.11_in_A_major,_K.331_(Mozart,_Wolfgang_Amadeus)|B4 A4 G#4 A4 C5:2 R D5 C5 B4 C5 E5:2 R F5 E5 D#5 E5 B5 A5 G#5 A5 B5 A5 G#5 A5 C6:2
+アイネ・クライネ・ナハトムジーク|モーツァルト（1791年没）|https://imslp.org/wiki/Eine_kleine_Nachtmusik,_K.525_(Mozart,_Wolfgang_Amadeus)|G4:2 R D4 R G4 R D4 R G4 D4 G4 B4 D5:2 R C5:2 R A4 R C5 R A4 R C5 A4 F#4 A4 D4:2
+カノン|パッヘルベル（1706年没）|https://imslp.org/wiki/Canon_and_Gigue_in_D_major,_P.37_(Pachelbel,_Johann)|F#5:2 E5:2 D5:2 C#5:2 B4:2 A4:2 B4:2 C#5:2 D5:2 C#5:2 B4:2 A4:2 G4:2 F#4:2 G4:2 E4:2
+威風堂々|エドワード・エルガー（1934年没）|https://imslp.org/wiki/Pomp_and_Circumstance_Marches,_Op.39_(Elgar,_Edward)|C4 F4:1.5 F4:.5 G4 A4 G4:2 F4:2 E4 F4 D4 E4 C4:4
+結婚行進曲|フェリックス・メンデルスゾーン（1847年没）|https://imslp.org/wiki/A_Midsummer_Night%27s_Dream,_Op.61_(Mendelssohn,_Felix)|C5:1.5 C5:.5 C5 C5:2 R E5:1.5 E5:.5 E5 E5:2 R C5:1.5 C5:.5 C5 F5:3
+別れの曲|フレデリック・ショパン（1849年没）|https://imslp.org/wiki/%C3%89tudes,_Op.10_(Chopin,_Fr%C3%A9d%C3%A9ric)|B4:2 E5:3 G#5 F#5:2 E5:2 D#5:2 C#5:2 B4:3 G#4 A4:2 B4:2 C#5:2 D#5:2 E5:4
+朝（ペール・ギュント）|エドヴァルド・グリーグ（1907年没）|https://imslp.org/wiki/Peer_Gynt_Suite_No.1,_Op.46_(Grieg,_Edvard)|G#4 F#4 E4 F#4 G#4 F#4 E4 F#4 G#4 C#5 B4 C#5 G#4 F#4 E4:4
+春の小川|岡野貞一（1941年没、1912年刊）|https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=13|E4 G4 A4 G4 E4 G4 C5 C5 A4 A4 G4 E4 C4 D4 E4:2
+故郷（ふるさと）|岡野貞一（1941年没、1914年刊）|https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=24|F4 F4 F4 G4:1.5 A4:.5 G4 A4 A4 Bb4 C5:2 R Bb4 C5 D5 A4:1.5 Bb4:.5 A4 G4 G4 E4 F4:2
+朧月夜|岡野貞一（1941年没、1914年刊）|https://www.tuins.ac.jp/common/docs/library/2011kodomo-PDF/2011-11horie.pdf#page=22|E4:.5 E4:.5 C4:1.5 D4:.5 E4:.5 G4:.5 G4:.5 A4:.5 G4 D4 E4:1.5 C4:.5 D4:.5 G4:.5 E4:2
+荒城の月|瀧廉太郎（1903年没、1901年刊）|https://imslp.org/wiki/K%C5%8Dj%C5%8D_no_Tsuki_(Taki,_Rentar%C5%8D)|F#4:.5 F#4:.5 B4:.5 C#5:.5 D5:.5 C#5:.5 B4 G4:.5 G4:.5 F#4:.5 E#4:.5 F#4 R

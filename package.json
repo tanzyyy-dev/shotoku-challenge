@@ -1,0 +1,1 @@
+{"name":"shotoku-challenge","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite","build":"tsc --noEmit && vite build","preview":"vite preview","test":"node --test tests/game.test.mjs","test:e2e":"playwright test"},"devDependencies":{"@playwright/test":"1.65.1","@types/node":"^26.6.11","typescript":"~5.9.3","vite":"8.4.0"}}
