@@ -9,6 +9,7 @@ const audio = new AudioEngine()
 const seal = `<img class="seal" src="${asset('art/seal.svg')}" width="35" height="35" alt="">`
 const arrow = '<span class="arrow" aria-hidden="true">→</span>'
 const numerals = ['一', '二', '三', '四']
+const narrationPausesMs = [1100, 1300]
 let game: Game
 let selected = ''
 let screen: 'home' | 'opening' | 'title' | 'game' | 'result' = 'home'
@@ -99,10 +100,13 @@ async function opening() {
     void audio.play(['opening'], 'music', undefined, true).catch(() => {})
     for (const [index, subtitle] of subtitles.entries()) {
       if (current !== scene) return
+      if (document.hidden) break
       find('#subtitle').textContent = subtitle
       find('.cover').dataset.act = String(index)
       const completed = await audio.play([`intro-${index}`], 'opening')
       if (!completed) break
+      const pause = narrationPausesMs[index]
+      if (pause) await new Promise<void>(resolve => window.setTimeout(resolve, pause))
     }
   } catch {
     if (current === scene) finishOpening('語りを再生できませんでした。試練から始められます。')

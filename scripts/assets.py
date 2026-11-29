@@ -35,6 +35,10 @@ INTRO = [
 ]
 MODEL = "mlx-community/Irodori-TTS-v4.1-Small-MF-fp16"
 MODEL_REVISION = "db0263236d010d4beb6ca67c529f410a6f71d755"
+SPEECH_MODELS = {
+    "meanflow": (MODEL, MODEL_REVISION),
+    "standard": ("mlx-community/Irodori-TTS-v4.1-Small-fp16", "8be8d91091380115f1ac77aeb6604ed588d05372"),
+}
 PITCH = dict(zip("CDEFGAB", [0, 2, 4, 5, 7, 9, 11]))
 
 
@@ -154,20 +158,30 @@ def render_speech(entries, force, part, start, limit):
                 jobs.append((f"{entry['id']}-{variant}", entry["reading"] + "。",
                              f"{voice}。標準語で、書かれた語だけを自然な速度で明瞭に読む。"))
     jobs = jobs[start:start+limit if limit else None]
-    model = load_model(MODEL, revision=MODEL_REVISION)
     override_path = ROOT / "content/speech-overrides.json"
     overrides = json.loads(override_path.read_text()) if override_path.exists() else {}
+    models = {}
     for index, (name, line, prompt) in enumerate(jobs, start=start):
         target = OUTPUT / f"{name}.mp3"
         if target.exists() and not force:
             continue
         seed = 20261129 + sum((i+1)*ord(c) for i, c in enumerate(name))
         override = overrides.get(name, {})
+        kind = override.get("model", "meanflow")
+        if kind not in models:
+            model_id, revision = SPEECH_MODELS[kind]
+            models[kind] = load_model(model_id, revision=revision)
+        model = models[kind]
+        seconds = override.get("seconds")
+        max_seconds = 12 if name.startswith("intro") else max(3.5, seconds or 0)
         result = next(model.generate(text=override.get("line", line), instruct=prompt,
-                                     seed=override.get("seed", seed), seconds=override.get("seconds"),
-                                     verbose=False, max_seconds=12 if name.startswith("intro") else 3.5))
+                                     seed=override.get("seed", seed), seconds=seconds,
+                                     verbose=False, max_seconds=max_seconds))
         samples = np.array(result.audio)
-        if not name.startswith("intro"):
+        if "samples" in override:
+            first, last = override["samples"]
+            samples = samples[first:last]
+        elif not name.startswith("intro"):
             samples = single_utterance(samples, result.sample_rate)
         encode(target, samples, result.sample_rate)
         if index % 20 == 0 or name.startswith("intro"):

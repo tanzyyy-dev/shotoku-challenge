@@ -1,4 +1,10 @@
 {
+  "people-008-0": {
+    "model": "standard",
+    "line": "鑑真。",
+    "seed": 240001,
+    "seconds": 1.12
+  },
   "people-017-2": {
     "line": "足利義満。",
     "seed": 20261220,
@@ -24,10 +30,52 @@
     "seed": 20261221,
     "seconds": 1.83
   },
+  "people-042-0": {
+    "model": "meanflow",
+    "line": "ガンジー。",
+    "seed": 240001,
+    "seconds": 1.12
+  },
+  "people-042-5": {
+    "model": "meanflow",
+    "line": "がんじー。",
+    "seed": 240500,
+    "seconds": 1.27
+  },
   "people-046-1": {
     "line": "湯川秀樹。",
     "seed": 20261220,
     "seconds": 1.51
+  },
+  "people-049-1": {
+    "model": "meanflow",
+    "line": "あいんしゅたいん。",
+    "seed": 240102,
+    "seconds": 2.09
+  },
+  "people-049-2": {
+    "model": "meanflow",
+    "line": "あいんしゅたいん。",
+    "seed": 240200,
+    "seconds": 1.91
+  },
+  "people-049-3": {
+    "model": "meanflow",
+    "line": "あいんしゅたいん。",
+    "seed": 240300,
+    "seconds": 1.91
+  },
+  "people-050-5": {
+    "model": "meanflow",
+    "line": "ガリレオ。",
+    "seed": 240501,
+    "seconds": 1.12
+  },
+  "people-053-3": {
+    "model": "meanflow",
+    "line": "キュリー夫人。",
+    "seed": 240301,
+    "seconds": 1.76
   },
   "people-055-2": {
     "line": "伊能忠敬。",
@@ -43,6 +91,18 @@
     "line": "小林一茶。",
     "seed": 20261200,
     "seconds": null
+  },
+  "people-080-4": {
+    "model": "meanflow",
+    "line": "ぴかそ。",
+    "seed": 240400,
+    "seconds": 1.12
+  },
+  "people-082-5": {
+    "model": "meanflow",
+    "line": "モネ。",
+    "seed": 240501,
+    "seconds": 0.97
   },
   "people-097-4": {
     "line": "荒川静香。",
@@ -64,20 +124,106 @@
     "seed": 20261221,
     "seconds": 1.25
   },
+  "words-009-2": {
+    "model": "standard",
+    "line": "くじら。",
+    "seed": 240200,
+    "seconds": 1.12
+  },
+  "words-012-0": {
+    "model": "standard",
+    "line": "ふくろう。",
+    "seed": 240000,
+    "seconds": 1.27
+  },
+  "words-012-1": {
+    "model": "standard",
+    "line": "ふくろう。",
+    "seed": 240100,
+    "seconds": 1.27
+  },
+  "words-012-2": {
+    "model": "standard",
+    "line": "フクロウ。",
+    "seed": 240202,
+    "seconds": 1.45
+  },
+  "words-012-3": {
+    "model": "standard",
+    "line": "ふくろう。",
+    "seed": 240300,
+    "seconds": 1.27
+  },
+  "words-012-4": {
+    "model": "meanflow",
+    "line": "それでは、読みます。フクロウ。以上です。",
+    "seed": 250400,
+    "seconds": 4.8,
+    "samples": [
+      97920,
+      156480
+    ]
+  },
+  "words-012-5": {
+    "model": "meanflow",
+    "line": "それでは、読みます。フクロウ。以上です。",
+    "seed": 250500,
+    "seconds": 4.8,
+    "samples": [
+      123840,
+      162240
+    ]
+  },
   "words-016-1": {
     "line": "ひまわり。",
     "seed": 20261220,
     "seconds": 1.25
+  },
+  "words-020-4": {
+    "model": "standard",
+    "line": "あじさい。",
+    "seed": 240400,
+    "seconds": 1.27
   },
   "words-020-5": {
     "line": "あじさい。",
     "seed": 20261220,
     "seconds": 1.25
   },
+  "words-023-3": {
+    "model": "meanflow",
+    "line": "イチョウ。秋には、葉が黄色くなります。",
+    "seed": 252230,
+    "seconds": 4.8,
+    "samples": [
+      0,
+      38400
+    ]
+  },
+  "words-023-4": {
+    "model": "meanflow",
+    "line": "いちょう。秋には、葉が黄色くなります。",
+    "seed": 252241,
+    "seconds": 4.8,
+    "samples": [
+      0,
+      26880
+    ]
+  },
   "words-023-5": {
     "line": "いちょう。",
     "seed": 20261220,
     "seconds": 1.25
+  },
+  "words-025-2": {
+    "model": "meanflow",
+    "line": "これから読みます。ツクシ。以上です。",
+    "seed": 251122,
+    "seconds": 4.8,
+    "samples": [
+      95040,
+      141120
+    ]
   },
   "words-035-1": {
     "line": "モモ。",
@@ -89,10 +235,28 @@
     "seed": 20261220,
     "seconds": 1.25
   },
+  "words-044-5": {
+    "model": "standard",
+    "line": "だいこん。",
+    "seed": 240500,
+    "seconds": 1.27
+  },
   "words-048-2": {
     "line": "じゃがいも。",
     "seed": 20261220,
     "seconds": 1.35
+  },
+  "words-050-1": {
+    "model": "standard",
+    "line": "とけい。",
+    "seed": 240100,
+    "seconds": 1.12
+  },
+  "words-050-4": {
+    "model": "standard",
+    "line": "時計。",
+    "seed": 240401,
+    "seconds": 0.97
   },
   "words-070-5": {
     "line": "くも。",
@@ -104,9 +268,45 @@
     "seed": 20261220,
     "seconds": 1.25
   },
+  "words-074-1": {
+    "model": "meanflow",
+    "line": "にじ。",
+    "seed": 240100,
+    "seconds": 1.12
+  },
+  "words-074-3": {
+    "model": "meanflow",
+    "line": "にじ。",
+    "seed": 240300,
+    "seconds": 1.12
+  },
+  "words-074-4": {
+    "model": "meanflow",
+    "line": "にじ。",
+    "seed": 240400,
+    "seconds": 1.12
+  },
+  "words-080-2": {
+    "model": "standard",
+    "line": "森。",
+    "seed": 240201,
+    "seconds": 0.97
+  },
   "words-088-2": {
     "line": "船。",
     "seed": 20261224,
     "seconds": 1.1
+  },
+  "words-095-5": {
+    "model": "standard",
+    "line": "すいぞくかん。",
+    "seed": 240500,
+    "seconds": 1.59
+  },
+  "words-096-2": {
+    "model": "standard",
+    "line": "じんじゃ。",
+    "seed": 240200,
+    "seconds": 1.27
   }
 }

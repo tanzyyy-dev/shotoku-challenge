@@ -43,7 +43,7 @@ uv pip install 'mlx-audio==0.6.8' 'fonttools[woff]' pillow
 
 - `content/words.txt` と `content/people.txt` は「分類｜表示名:読み」の形式です。分類と項目の区切りには半角 `|` を使い、項目同士は空白で区切ります。表示名と読みが同じときは表示名のみ記述できます。
 - `content/music.txt` の各行は楽曲名、作曲者・年代、出典、単旋律の順に半角 `|` で区切ります。`C4` は中央のド1拍、`C4:2` は2拍、`R` は休符です。各楽曲の4音色を合成し、約6秒のモノラルMP3にします。
-- ファイル名の連番は行内の順番も含めた登録順です。追加は原則末尾に行います。並べ替えや読みの変更をしたら、カタログを更新し、影響する音声を再生成します。`speech --part words --start 0 --limit 6 --force` のように範囲を指定できます。既存ファイルは通常スキップします。聞き取りの確認で変更した入力と生成条件は `content/speech-overrides.json` に記録しています。
+- ファイル名の連番は行内の順番も含めた登録順です。追加は原則末尾に行います。並べ替えや読みの変更をしたら、カタログを更新し、影響する音声を再生成します。`speech --part words --start 0 --limit 6 --force` のように範囲を指定できます。既存ファイルは通常スキップします。聞き取りの確認で変更した入力と生成条件は `content/speech-overrides.json` に記録しています。`model: standard` は同じIrodori-TTSの通常版を使い、`samples` がある素材は生成した発声を指定のサンプル区間で切り出します。
 - `scripts/assets.py` の `VOICES` と `INTRO` が声質と字幕の原稿です。原稿を変更したら `catalog` と `speech --part intro --force` を実行します。音声は冒頭と末尾を整え、ピークとRMSを確認してから24kHz・40kbpsのMP3に変換します。
 - `scripts/art.py` は原画2枚とNoto Serif JPのTTFからWebPとOGP用JPEGを作ります。フォントの日本語サブセットも素材の追加時に作り直します。
 
@@ -57,7 +57,7 @@ uv pip install 'mlx-audio==0.6.8' 'fonttools[woff]' pillow
 
 ## 素材の出典
 
-- 事前生成音声には **Irodori-TTS v4.1 Small MeanFlow FP16** のMLX版を使用。使用したチェックポイントは `db0263236d010d4beb6ca67c529f410a6f71d7554` です。6声とも文章で指定した架空の話者です。 [原モデルと利用条件](https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small-MF) · [MLX変換モデル](https://huggingface.co/mlx-community/Irodori-TTS-v4.1-Small-MF-fp16) · [音声コーデック](https://huggingface.co/Aratako/Semantic-DACVAE-Japanese-32dim)
+- 事前生成音声には **Irodori-TTS v4.1 Small MeanFlow FP16** のMLX版を使用。使用したチェックポイントは `db0263236d010d4beb6ca67c529f410a6f71d7554` です。一部の差し替え音声は通常版のチェックポイント `8be8d91091380115f1ac77aeb6604ed588d05372` を使います。6声とも文章で指定した架空の話者です。 [原モデルと利用条件](https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small-MF) · [MLX変換モデル](https://huggingface.co/mlx-community/Irodori-TTS-v4.1-Small-MF-fp16) · [通常版のMLX変換モデル](https://huggingface.co/mlx-community/Irodori-TTS-v4.1-Small-fp16) · [音声コーデック](https://huggingface.co/Aratako/Semantic-DACVAE-Japanese-32dim)
 - 楽曲は [各曲の原曲・出典](content/music.txt) に基づく単旋律を再入力し、Pythonで生成しています。日本で保護期間が満了していた原曲旋律を使用し、市販録音、歌詞、第三者の編曲音源は収録していません。 [文化庁の保護期間Q&A](https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html)
 - 書体は **Noto Serif JP**。配布物に [SIL Open Font License 1.1](public/art/OFL-NotoSerifJP.txt) を同梱しています。 [Noto Serif JP](https://github.com/google/fonts/tree/main/ofl/notoserifjp)
 - 宮廷絵と舞台背景は本作向けのImageGen生成素材。使用画像、制作指示、検証結果は [品質記録](docs/quality.md) にあります。
