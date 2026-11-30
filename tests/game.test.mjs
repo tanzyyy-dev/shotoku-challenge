@@ -5,17 +5,18 @@ import catalog from '../src/catalog.json' with { type: 'json' }
 import audioRejections from '../src/audio-rejections.json' with { type: 'json' }
 import { Game, generateQuestion, maxReplays, playableVariants } from '../src/game.ts'
 
-test('20,000 draws produce three distinct playable voices and four choices with one unheard word', () => {
+test('20,000 draws preserve distinct approved voices and exactly one correct choice under both rules', () => {
   const positions = [0, 0, 0, 0]
   let state = 0x654321
   const random = () => ((state = (Math.imul(state, 1664525) + 1013904223) >>> 0) / 2 ** 32)
   let previous
   for (let draw = 0; draw < 20_000; draw++) {
-    const question = generateQuestion(random, previous)
-    const { fake, tracks, choices } = question
-    assert.equal(tracks.length, 3)
-    assert.equal(new Set(tracks.map(track => track.entry.id)).size, 3)
-    assert.equal(new Set(tracks.map(track => track.variant)).size, 3)
+    const question = generateQuestion(random, previous, draw + 1)
+    const { checkpoint, correct, tracks, choices } = question
+    assert.equal(checkpoint, (draw + 1) % 10 === 0)
+    assert.equal(tracks.length, checkpoint ? 4 : 3)
+    assert.equal(new Set(tracks.map(track => track.entry.id)).size, tracks.length)
+    assert.equal(new Set(tracks.map(track => track.variant)).size, tracks.length)
     for (const { entry, variant } of tracks) {
       assert.ok(playableVariants(entry).includes(variant))
       assert.ok(!Object.hasOwn(audioRejections.rejected, `${entry.id}-${variant}`))
@@ -23,9 +24,9 @@ test('20,000 draws produce three distinct playable voices and four choices with 
     assert.equal(choices.length, 4)
     assert.equal(new Set(choices.map(choice => choice.id)).size, 4)
     assert.ok(choices.every(choice => choice.id.startsWith('words-') && playableVariants(choice).length > 0))
-    assert.deepEqual(choices.filter(choice => !tracks.some(track => track.entry.id === choice.id)), [fake])
+    assert.deepEqual(choices.filter(choice => tracks.some(track => track.entry.id === choice.id) === checkpoint), [correct])
     assert.ok(choices.every(choice => !previous?.choices.some(entry => entry.id === choice.id)))
-    positions[choices.indexOf(fake)]++
+    positions[choices.indexOf(correct)]++
     previous = question
   }
   assert.ok(positions.every(value => Math.abs(value / 20_000 - .25) < .015))
@@ -34,7 +35,7 @@ test('20,000 draws produce three distinct playable voices and four choices with 
 test('five replays per game across questions, continued streak, and immediate loss', () => {
   const game = new Game()
   assert.equal(game.streak, 0)
-  assert.equal(game.answer(game.question.fake.id), false)
+  assert.equal(game.answer(game.question.correct.id), false)
   assert.equal(game.begin(), true)
   assert.equal(game.begin(), false)
   assert.equal(game.canAnswer, false)
@@ -60,7 +61,8 @@ test('five replays per game across questions, continued streak, and immediate lo
     }
     assert.equal(game.canPlay, i === 0)
     const question = game.question
-    assert.equal(game.answer(question.fake.id), true)
+    assert.equal(question.checkpoint, (i + 1) % 10 === 0)
+    assert.equal(game.answer(question.correct.id), true)
     assert.equal(game.streak, i + 1)
     assert.equal(game.hasListened, false)
     assert.notEqual(game.question, question)

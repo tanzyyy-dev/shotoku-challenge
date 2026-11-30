@@ -172,6 +172,9 @@ main:focus { outline: none; }
 .ripple-1 { margin-top: 9%; }
 .ripple-1 { color: #e5a193; }
 .ripple-2 { color: #e0d2a8; }
+.ripple-3 { color: #b9c7bb; margin-top: 5%; }
+.checkpoint::after { border-color: #e7b674; box-shadow: 0 0 0 3px #7f3c2c88; }
+.checkpoint .stage-head h1 { color: #f8dba1; }
 .ripple i { position: absolute; inset: 2%; border: 1px solid currentColor; border-radius: 100%; opacity: .36; }
 .ripple i:nth-child(2) { inset: 15%; opacity: .62; }
 .ripple i:nth-child(3) { inset: 28%; opacity: .78; }

@@ -4,10 +4,10 @@ import audioApprovals from './audio-approvals.json' with { type: 'json' }
 
 export type Entry = { id: string; label: string; variants: number }
 export type Track = { entry: Entry; variant: number }
-export type Question = { tracks: Track[]; choices: Entry[]; fake: Entry }
+export type Question = { checkpoint: boolean; tracks: Track[]; choices: Entry[]; correct: Entry }
 export type Answer = { question: Question; choice: Entry }
-export const trackCount = 3
 export const maxReplays = 5
+export const musicFromQuestion = 50
 
 export const titleTiers = [
   { minimum: 0, title: '凡人' },
@@ -38,7 +38,7 @@ export function playableVariants(entry: Entry): number[] {
     })
 }
 
-function selectTracks(pool: readonly Entry[], random: () => number): Track[] {
+function selectTracks(pool: readonly Entry[], trackCount: number, random: () => number): Track[] {
   const assigned = new Map<number, Entry>()
   const assign = (entry: Entry, seen: Set<number>): boolean => {
     for (const variant of shuffle(playableVariants(entry), random)) {
@@ -57,21 +57,23 @@ function selectTracks(pool: readonly Entry[], random: () => number): Track[] {
     assign(entry, new Set())
     if (assigned.size === trackCount) break
   }
-  if (assigned.size < trackCount) throw new Error('Not enough distinct playable voices for three tracks')
+  if (assigned.size < trackCount) throw new Error(`Not enough distinct playable voices for ${trackCount} tracks`)
   return [...assigned].map(([variant, entry]) => ({ entry, variant }))
 }
 
 const words = catalog.words.filter(entry => playableVariants(entry).length > 0)
 
-export function generateQuestion(random = Math.random, previous?: Question): Question {
+export function generateQuestion(random = Math.random, previous?: Question, number = 1): Question {
+  const checkpoint = number % 10 === 0
   const recent = new Set(previous?.choices.map(entry => entry.id))
   const pool = shuffle(words.filter(entry => !recent.has(entry.id)), random)
-  const tracks = selectTracks(pool, random)
+  const tracks = selectTracks(pool, checkpoint ? 4 : 3, random)
   const heard = tracks.map(track => track.entry)
   const heardIds = new Set(heard.map(entry => entry.id))
-  const fakeCandidates = pool.filter(entry => !heardIds.has(entry.id))
-  const fake = fakeCandidates[Math.floor(random() * fakeCandidates.length)]
-  return { tracks, fake, choices: shuffle([...heard, fake], random) }
+  const unheard = shuffle(pool.filter(entry => !heardIds.has(entry.id)), random)
+  const correct = checkpoint ? heard[Math.floor(random() * heard.length)] : unheard[0]
+  const choices = checkpoint ? [correct, ...unheard.slice(0, 3)] : [...heard, correct]
+  return { checkpoint, tracks, correct, choices: shuffle(choices, random) }
 }
 
 export class Game {
@@ -106,9 +108,9 @@ export class Game {
     if (!choice) return false
     this.answers.push({ question, choice })
     this.hasListened = false
-    if (choice.id === question.fake.id) {
+    if (choice.id === question.correct.id) {
       this.streak++
-      this.question = generateQuestion(Math.random, question)
+      this.question = generateQuestion(Math.random, question, this.streak + 1)
     } else {
       this.question = undefined
     }

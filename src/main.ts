@@ -1,6 +1,7 @@
 import './style.css'
 import { AudioEngine, asset, fileFor } from './audio'
-import { Game, maxReplays, titleFor, titleTiers, trackCount } from './game'
+import { Game, maxReplays, musicFromQuestion, titleFor, titleTiers } from './game'
+import catalog from './catalog.json'
 import { resultImage } from './result-image'
 import subtitles from './intro.json'
 
@@ -19,6 +20,65 @@ let volume = 80
 let imageURL: string | undefined
 let shareFile: File | undefined
 let reviewButton: HTMLButtonElement | undefined
+let musicRun: AbortController | undefined
+let previousTune = ''
+
+function musicDifficulty() {
+  return screen === 'game' && Boolean(game.question) && game.streak + 1 >= musicFromQuestion
+}
+
+function stopBackgroundMusic() {
+  musicRun?.abort()
+  musicRun = undefined
+  audio.stop('music')
+}
+
+function pickTune() {
+  const choices = catalog.music.filter(entry => entry.id !== previousTune)
+  const entry = choices[Math.floor(Math.random() * choices.length)]
+  previousTune = entry.id
+  return `${entry.id}-${Math.floor(Math.random() * entry.variants)}`
+}
+
+function startBackgroundMusic() {
+  if (musicRun || document.hidden || !musicDifficulty()) return
+  const run = new AbortController()
+  musicRun = run
+  void playBackgroundMusic(run)
+}
+
+async function playBackgroundMusic(run: AbortController) {
+  const active = () => !run.signal.aborted && !document.hidden && musicDifficulty()
+  let tune = pickTune()
+  try {
+    while (active()) {
+      const next = pickTune()
+      try {
+        await audio.unlock()
+        if (!active()) break
+        if (await audio.play([tune], 'music', () => audio.preload([next]))) {
+          tune = next
+          continue
+        }
+      } catch { /* Retry with another tune if playback cannot start. */ }
+      if (!active()) break
+      tune = next
+      await new Promise<void>(resolve => window.setTimeout(resolve, 800))
+    }
+  } finally {
+    if (musicRun === run) musicRun = undefined
+  }
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (screen !== 'game') return
+  if (document.hidden) stopBackgroundMusic()
+  else startBackgroundMusic()
+})
+window.addEventListener('pagehide', () => {
+  if (screen === 'game') stopBackgroundMusic()
+})
+window.addEventListener('pageshow', startBackgroundMusic)
 
 function escapeText(value: string) {
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
@@ -122,8 +182,10 @@ function startGame() {
   shareFile = undefined
   if (oldURL) setTimeout(() => URL.revokeObjectURL(oldURL), 1000)
   scene++
+  stopBackgroundMusic()
   audio.stop()
   reviewButton = undefined
+  previousTune = ''
   game = new Game()
   void audio.unlock().then(() => {
     preload()
@@ -137,7 +199,7 @@ function preload() {
   if (question) audio.preload(question.tracks.map(fileFor))
 }
 
-function ripples() {
+function ripples(trackCount: number) {
   return `<div class="ripples" aria-hidden="true">${numerals.slice(0, trackCount).map((n, i) =>
     `<div class="ripple ripple-${i}"><i></i><i></i><i></i><b></b><span>${n}</span></div>`).join('')}</div>`
 }
@@ -147,26 +209,27 @@ function renderQuestion() {
   selected = ''
   judging = false
   const question = game.question!
+  const checkpoint = question.checkpoint
   app.innerHTML = `<div class="play-shell"><div class="play-chrome">${header()}<p class="journey">${game.streak} 問連続正解</p></div>
     <main class="play-layout" tabindex="-1">
-      <section class="listening" aria-labelledby="mode">
+      <section class="listening${checkpoint ? ' checkpoint' : ''}" aria-labelledby="mode">
         <div class="stage-image" aria-hidden="true"></div>
-        <div class="stage-head"><h1 id="mode">ことば</h1></div>
-        ${ripples()}
+        <div class="stage-head"><h1 id="mode">${checkpoint ? '関所' : 'ことば'}</h1>${musicDifficulty() ? '<p>伴奏あり</p>' : ''}</div>
+        ${ripples(question.tracks.length)}
         <div class="stage-cue" id="stage-cue" aria-hidden="true" hidden></div>
         <div class="listen-actions">
-          <button class="listen" id="play" type="button"><span class="triangle" aria-hidden="true"></span><span id="play-label">三つの単語を聴く</span></button>
+          <button class="listen" id="play" type="button"><span class="triangle" aria-hidden="true"></span><span id="play-label">${checkpoint ? '四つ' : '三つ'}の単語を聴く</span></button>
           <p class="remaining" id="remaining">聴き直し あと${game.replaysRemaining}回</p>
         </div>
       </section>
       <section class="sheet" aria-labelledby="question">
         <div class="sheet-inner">
           <div class="question-count"><span>第 ${game.streak + 1} 問</span></div>
-          <h2 id="question">鳴らなかった単語は？</h2>
+          <h2 id="question">${checkpoint ? '鳴った単語は？' : '鳴らなかった単語は？'}</h2>
           <div class="choices" role="group" aria-label="選択肢">
             ${question.choices.map(({label, id}, i) => `<button class="choice" type="button" data-choice="${id}" aria-pressed="false" disabled><span aria-hidden="true">${numerals[i]}</span><strong>${escapeText(label)}</strong><i aria-hidden="true"></i></button>`).join('')}
           </div>
-          <p class="status" id="question-status" role="status">音を聴き終えると選べます。</p>
+          <p class="status" id="question-status" role="status">${checkpoint ? '四択のうち、鳴るのは一つだけ。' : '音を聴き終えると選べます。'}</p>
           <button class="primary confirm" type="button" id="confirm" disabled>回答を確定 ${arrow}</button>
         </div>
       </section>
@@ -178,6 +241,7 @@ function renderQuestion() {
   }
   find('#confirm').addEventListener('click', advance)
   preload()
+  startBackgroundMusic()
 }
 
 function choose(id: string) {
@@ -203,7 +267,8 @@ function updateQuestion(status: string, sounding = false, count?: number) {
   const playButton = find<HTMLButtonElement>('#play')
   playButton.disabled = !game.canPlay
   find('#play-label').textContent = count !== undefined ? 'まもなく再生' : sounding ? '再生中' : game.playing ? '読み込み中…' :
-    !game.hasListened ? '三つの単語を聴く' : game.replaysRemaining ? 'もう一度聴く' : '聴き直し終了'
+    !game.hasListened ? `${game.question?.checkpoint ? '四つ' : '三つ'}の単語を聴く` :
+    game.replaysRemaining ? 'もう一度聴く' : '聴き直し終了'
   find('#remaining').textContent = `聴き直し あと${game.replaysRemaining}回`
   find<HTMLButtonElement>('#confirm').disabled = !game.canAnswer || !selected
   for (const button of app.querySelectorAll<HTMLButtonElement>('[data-choice]')) button.disabled = !game.canAnswer
@@ -237,7 +302,8 @@ async function playQuestion() {
   if (judging || !game.begin()) return
   const current = scene
   const activeGame = game
-  const files = activeGame.question!.tracks.map(fileFor)
+  const question = activeGame.question!
+  const files = question.tracks.map(fileFor)
   const controller = new AbortController()
   const interruptPage = () => controller.abort()
   const interrupt = () => {
@@ -248,20 +314,22 @@ async function playQuestion() {
 
   updateQuestion('音を準備しています。')
   audio.stop('effects')
-  audio.stop('music')
   let status = '音が止まりました。もう一度お試しください。'
   try {
     interrupt()
     await audio.unlock()
+    startBackgroundMusic()
     await audio.prepare(files)
     controller.signal.throwIfAborted()
     await countdown(controller.signal)
     controller.signal.throwIfAborted()
     const completed = await audio.play(files, 'question', () => {
-      updateQuestion('三つの単語が同時に鳴っています。', true)
+      updateQuestion(`${question.checkpoint ? '四つ' : '三つ'}の単語が同時に鳴っています。`, true)
     })
     activeGame.end(completed)
-    if (completed) status = '鳴らなかった単語を一つ選んでください。'
+    if (completed) status = question.checkpoint
+      ? '四択から、鳴った単語を一つ選んでください。'
+      : '鳴らなかった単語を一つ選んでください。'
   } catch {
     activeGame.end(false)
     if (!controller.signal.aborted) status = '音を再生できませんでした。もう一度お試しください。'
@@ -284,22 +352,22 @@ async function advance() {
   if (judging || !question || !game.answer(selected)) return
   judging = true
   const current = scene
-  const correct = selected === question.fake.id
+  const correct = selected === question.correct.id
   const verdict = correct ? '正解' : '不正解'
   const mark = correct
     ? '<path pathLength="1" d="M69 21C52 8 26 15 17 36c-9 21 3 44 24 48 22 5 46-11 46-34 0-14-6-25-14-30"/>'
     : '<path pathLength="1" d="M24 22q18 16 53 57"/><path pathLength="1" d="M78 21Q53 45 22 77"/>'
-  audio.stop()
+  if (!correct) stopBackgroundMusic()
   for (const button of app.querySelectorAll<HTMLButtonElement>('.choice, #play, #confirm')) {
     button.disabled = true
-    if (button.dataset.choice === question.fake.id) button.dataset.verdict = 'correct'
+    if (button.dataset.choice === question.correct.id) button.dataset.verdict = 'correct'
     else if (button.dataset.choice === selected) button.dataset.verdict = 'wrong'
   }
   find('.listening').classList.add('judging')
   const cue = find('#stage-cue')
   cue.hidden = false
   cue.innerHTML = `<div class="answer-mark ${correct ? 'is-correct' : 'is-wrong'}"><svg viewBox="0 0 100 100">${mark}</svg><span>${verdict}</span></div>`
-  find('#question-status').textContent = correct ? '正解！' : `不正解。正解は「${question.fake.label}」です。`
+  find('#question-status').textContent = correct ? '正解！' : `不正解。正解は「${question.correct.label}」です。`
   void audio.play([correct ? 'answer-correct' : 'answer-wrong'], 'effects').catch(() => {})
   await new Promise<void>(resolve => window.setTimeout(resolve, correct ? 1050 : 1450))
   if (scene !== current) return
@@ -356,12 +424,12 @@ function renderResult() {
         <div class="review-head"><h2 id="review-heading">答え合わせ</h2><p>再生を押すと、何度でも聴き直せます。</p></div>
         <p id="review-status" class="sr-only" role="status"></p>
         ${game.answers.map(({ question, choice }, index) => {
-          const correct = choice.id === question.fake.id
+          const correct = choice.id === question.correct.id
           return `<details name="answers">
-            <summary><span class="review-number">${String(index+1).padStart(2, '0')}</span><strong>${escapeText(question.fake.label)}</strong><span class="verdict ${correct ? 'correct' : ''}">${correct ? '○ 正解' : '× 不正解'}</span></summary>
+            <summary><span class="review-number">${String(index+1).padStart(2, '0')}</span><strong>${escapeText(question.correct.label)}</strong><span class="verdict ${correct ? 'correct' : ''}">${correct ? '○ 正解' : '× 不正解'}</span></summary>
             <div class="review-content">
-              <dl><div><dt>あなたの回答</dt><dd>${escapeText(choice.label)}</dd></div><div><dt>鳴らなかった音</dt><dd>${escapeText(question.fake.label)}</dd></div></dl>
-              ${listenButton('三つの単語を同時に聴く', question.tracks.map(fileFor), 'mix')}
+              <dl><div><dt>あなたの回答</dt><dd>${escapeText(choice.label)}</dd></div><div><dt>${question.checkpoint ? '鳴った単語（関所）' : '鳴らなかった単語'}</dt><dd>${escapeText(question.correct.label)}</dd></div></dl>
+              ${listenButton(`${question.checkpoint ? '四つ' : '三つ'}の単語を同時に聴く`, question.tracks.map(fileFor), 'mix')}
               <ul class="individuals">${question.tracks.map((track) => `<li>${listenButton(track.entry.label, [fileFor(track)])}</li>`).join('')}</ul>
             </div></details>`
         }).join('')}
