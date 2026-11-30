@@ -1,6 +1,6 @@
 import './style.css'
 import { AudioEngine, asset, fileFor } from './audio'
-import { Game, maxReplays, titleFor, trackCount } from './game'
+import { Game, maxReplays, titleFor, titleTiers, trackCount } from './game'
 import { resultImage } from './result-image'
 import subtitles from './intro.json'
 
@@ -338,6 +338,19 @@ function renderResult() {
           <div class="result-actions"><button class="primary" id="retry">もう一度挑む ${arrow}</button><a class="outline" id="download" download="shotoku-challenge.png" aria-disabled="true" tabindex="-1">結果画像を保存</a><button class="outline" id="share" hidden>画像を共有</button></div>
           <p class="status" id="image-status" role="status">結果画像を準備しています。</p>
         </div>
+      </section>
+      <section class="title-guide" aria-labelledby="title-guide-heading">
+        <div class="review-head"><h2 id="title-guide-heading">称号一覧</h2><p>連続正解数で決まります。</p></div>
+        <ul class="title-list">
+          ${titleTiers.map((tier, index) => {
+            const next = titleTiers[index + 1]
+            const condition = next ? `${tier.minimum}〜${next.minimum - 1}問` : `${tier.minimum}問以上`
+            return `<li ${tier.title === title ? 'aria-current="true"' : ''}>
+              <span class="title-condition">${condition}</span><strong>${tier.title}</strong>
+              ${tier.title === title ? '<span class="title-earned">今回獲得</span>' : ''}
+            </li>`
+          }).join('')}
+        </ul>
       </section>
       <section class="review" aria-labelledby="review-heading">
         <div class="review-head"><h2 id="review-heading">答え合わせ</h2><p>再生を押すと、何度でも聴き直せます。</p></div>

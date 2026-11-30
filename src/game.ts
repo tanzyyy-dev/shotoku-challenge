@@ -9,12 +9,16 @@ export type Answer = { question: Question; choice: Entry }
 export const trackCount = 3
 export const maxReplays = 5
 
+export const titleTiers = [
+  { minimum: 0, title: '凡人' },
+  { minimum: 10, title: '聖徳太子の生まれ変わり' },
+  { minimum: 30, title: '聖徳太子を超えし者' },
+  { minimum: 50, title: '神の耳を持つ者' },
+  { minimum: 100, title: '聴覚最強生物' },
+] as const
+
 export function titleFor(streak: number): string {
-  if (streak >= 100) return '聴覚最強生物'
-  if (streak >= 50) return '神の耳を持つ者'
-  if (streak >= 30) return '聖徳太子を超えし者'
-  if (streak >= 10) return '聖徳太子の生まれ変わり'
-  return '凡人'
+  return (titleTiers.findLast(tier => streak >= tier.minimum) ?? titleTiers[0]).title
 }
 
 export function shuffle<T>(values: readonly T[], random = Math.random): T[] {
