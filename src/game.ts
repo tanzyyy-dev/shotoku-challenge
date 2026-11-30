@@ -7,7 +7,7 @@ export type Track = { entry: Entry; variant: number }
 export type Question = { tracks: Track[]; choices: Entry[]; fake: Entry }
 export type Answer = { question: Question; choice: Entry }
 export const trackCount = 3
-export const maxPlays = 3
+export const maxReplays = 5
 
 export function titleFor(streak: number): string {
   if (streak >= 100) return '聴覚最強生物'
@@ -74,11 +74,12 @@ export class Game {
   question: Question | undefined = generateQuestion()
   readonly answers: Answer[] = []
   streak = 0
-  plays = 0
+  replaysRemaining = maxReplays
+  hasListened = false
   playing = false
 
-  get canPlay() { return Boolean(this.question) && !this.playing && this.plays < maxPlays }
-  get canAnswer() { return Boolean(this.question) && !this.playing && this.plays > 0 }
+  get canPlay() { return Boolean(this.question) && !this.playing && (!this.hasListened || this.replaysRemaining > 0) }
+  get canAnswer() { return Boolean(this.question) && !this.playing && this.hasListened }
 
   begin() {
     if (!this.canPlay) return false
@@ -89,7 +90,9 @@ export class Game {
   end(completed: boolean) {
     if (!this.playing) return
     this.playing = false
-    if (completed) this.plays++
+    if (!completed) return
+    if (this.hasListened) this.replaysRemaining--
+    this.hasListened = true
   }
 
   answer(id: string) {
@@ -98,7 +101,7 @@ export class Game {
     const choice = question.choices.find(item => item.id === id)
     if (!choice) return false
     this.answers.push({ question, choice })
-    this.plays = 0
+    this.hasListened = false
     if (choice.id === question.fake.id) {
       this.streak++
       this.question = generateQuestion(Math.random, question)

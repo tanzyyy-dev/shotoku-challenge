@@ -1,6 +1,6 @@
 import './style.css'
 import { AudioEngine, asset, fileFor } from './audio'
-import { Game, maxPlays, titleFor, trackCount } from './game'
+import { Game, maxReplays, titleFor, trackCount } from './game'
 import { resultImage } from './result-image'
 import subtitles from './intro.json'
 
@@ -66,7 +66,7 @@ function landing(ready: boolean, message = '') {
         ${ready ? '' : '<button class="quiet" id="skip">オープニングを飛ばす</button>'}
       </div>
       ${message ? `<p class="cover-note" role="status">${message}</p>` : ''}
-      <p class="cover-meta">再生は各問3回まで <span></span> 不正解で終了</p>
+      <p class="cover-meta">聴き直しは1ゲームで${maxReplays}回まで <span></span> 不正解で終了</p>
     </main>
   </div>`
   if (ready) focusMain()
@@ -156,7 +156,7 @@ function renderQuestion() {
         <div class="stage-cue" id="stage-cue" aria-hidden="true" hidden></div>
         <div class="listen-actions">
           <button class="listen" id="play" type="button"><span class="triangle" aria-hidden="true"></span><span id="play-label">三つの単語を聴く</span></button>
-          <p class="remaining" id="remaining">あと${maxPlays}回</p>
+          <p class="remaining" id="remaining">聴き直し あと${game.replaysRemaining}回</p>
         </div>
       </section>
       <section class="sheet" aria-labelledby="question">
@@ -203,8 +203,8 @@ function updateQuestion(status: string, sounding = false, count?: number) {
   const playButton = find<HTMLButtonElement>('#play')
   playButton.disabled = !game.canPlay
   find('#play-label').textContent = count !== undefined ? 'まもなく再生' : sounding ? '再生中' : game.playing ? '読み込み中…' :
-    game.plays === maxPlays ? '再生終了' : game.plays ? 'もう一度聴く' : '三つの単語を聴く'
-  find('#remaining').textContent = `あと${maxPlays - game.plays}回`
+    !game.hasListened ? '三つの単語を聴く' : game.replaysRemaining ? 'もう一度聴く' : '聴き直し終了'
+  find('#remaining').textContent = `聴き直し あと${game.replaysRemaining}回`
   find<HTMLButtonElement>('#confirm').disabled = !game.canAnswer || !selected
   for (const button of app.querySelectorAll<HTMLButtonElement>('[data-choice]')) button.disabled = !game.canAnswer
   find('#question-status').textContent = status

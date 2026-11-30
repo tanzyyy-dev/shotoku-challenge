@@ -69,15 +69,18 @@ test('countdown, three synchronized words, streak ends on a miss, review, PNG an
     if (i === 0) {
       await page.keyboard.press('2')
       await expect(options(page).nth(1)).toHaveAttribute('aria-pressed', 'true')
-      for (let replay = 0; replay < 2; replay++) {
-        await play(page).click()
-        await expect(confirm(page)).toBeDisabled()
-        await expect(page.locator('#stage-cue')).toHaveText('3')
-        await expect(confirm(page)).toBeEnabled()
-      }
-      await expect(play(page)).toHaveText('再生終了')
+    }
+    await expect(page.locator('#remaining')).toHaveText(`聴き直し あと${i === 0 ? 5 : 3}回`)
+    for (let replay = 0; replay < (i === 0 ? 2 : 3); replay++) {
+      await play(page).click()
+      await expect(confirm(page)).toBeDisabled()
+      await expect(page.locator('#stage-cue')).toHaveText('3')
+      await expect(options(page).first()).toBeEnabled()
+    }
+    await expect(page.locator('#remaining')).toHaveText(`聴き直し あと${i === 0 ? 3 : 0}回`)
+    if (i === 1) {
+      await expect(play(page)).toHaveText('聴き直し終了')
       await expect(play(page)).toBeDisabled()
-      await expect(page.locator('#remaining')).toHaveText('あと0回')
     }
     const ids = await options(page).evaluateAll(buttons => buttons.map(button => (button as HTMLElement).dataset.choice!))
     const answer = ids.findIndex(id => requested.includes(id) === (i === 1))
@@ -119,25 +122,25 @@ test('countdown, three synchronized words, streak ends on a miss, review, PNG an
   expect(buffer.readUInt32BE(20)).toBe(1200)
   await page.getByRole('button', { name: 'もう一度挑む' }).click()
   await expect(page.locator('.question-count')).toContainText('第 1 問')
-  await expect(page.locator('#remaining')).toHaveText('あと3回')
+  await expect(page.locator('#remaining')).toHaveText('聴き直し あと5回')
   await expect(options(page).first()).toBeDisabled()
   expect(await page.evaluate(() => [localStorage.length, sessionStorage.length, document.cookie])).toEqual([0, 0, ''])
   expect(errors).toEqual([])
   expect(foreign).toEqual([])
 })
 
-test('failed audio requests leave all three attempts available and can be retried', async ({ page }) => {
+test('failed or interrupted playback preserves the replay budget', async ({ page }) => {
   let fail = true
   await page.route('**/audio/words-*.mp3', route => fail ? route.fulfill({ status: 503 }) : route.continue())
   await startWithoutIntro(page)
   await play(page).click()
   await expect(page.locator('#question-status')).toContainText('再生できませんでした')
-  await expect(page.locator('#remaining')).toHaveText('あと3回')
+  await expect(page.locator('#remaining')).toHaveText('聴き直し あと5回')
   await expect(options(page).first()).toBeDisabled()
   fail = false
   await play(page).click()
   await expect(options(page).first()).toBeEnabled()
-  await expect(page.locator('#remaining')).toHaveText('あと2回')
+  await expect(page.locator('#remaining')).toHaveText('聴き直し あと5回')
 
   // Dispatch a visibility change as soon as the running mix reaches the listening stage.
   await page.evaluate(() => {
@@ -153,7 +156,7 @@ test('failed audio requests leave all three attempts available and can be retrie
   })
   await play(page).click()
   await expect(page.locator('#question-status')).toContainText('音が止まりました')
-  await expect(page.locator('#remaining')).toHaveText('あと2回')
+  await expect(page.locator('#remaining')).toHaveText('聴き直し あと5回')
   await expect(options(page).first()).toBeEnabled()
 })
 

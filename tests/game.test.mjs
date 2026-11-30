@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import catalog from '../src/catalog.json' with { type: 'json' }
 import audioRejections from '../src/audio-rejections.json' with { type: 'json' }
-import { Game, generateQuestion, maxPlays, playableVariants } from '../src/game.ts'
+import { Game, generateQuestion, maxReplays, playableVariants } from '../src/game.ts'
 
 test('20,000 draws produce three distinct playable voices and four choices with one unheard word', () => {
   const positions = [0, 0, 0, 0]
@@ -31,7 +31,7 @@ test('20,000 draws produce three distinct playable voices and four choices with 
   assert.ok(positions.every(value => Math.abs(value / 20_000 - .25) < .015))
 })
 
-test('three completed plays per question, continued streak beyond the catalog, and immediate loss', () => {
+test('five replays per game across questions, continued streak, and immediate loss', () => {
   const game = new Game()
   assert.equal(game.streak, 0)
   assert.equal(game.answer(game.question.fake.id), false)
@@ -39,24 +39,30 @@ test('three completed plays per question, continued streak beyond the catalog, a
   assert.equal(game.begin(), false)
   assert.equal(game.canAnswer, false)
   game.end(false)
-  assert.equal(game.plays, 0)
-  assert.equal(maxPlays, 3)
-  for (let i = 0; i < maxPlays; i++) {
-    assert.equal(game.begin(), true)
-    game.end(true)
-  }
-  assert.equal(game.begin(), false)
-  assert.equal(game.answer('invalid'), false)
+  assert.equal(game.hasListened, false)
+  assert.equal(game.replaysRemaining, maxReplays)
+  assert.equal(maxReplays, 5)
 
   for (let i = 0; i < 101; i++) {
-    if (i > 0) {
+    assert.equal(game.begin(), true)
+    game.end(true)
+    assert.equal(game.replaysRemaining, i === 0 ? 5 : i === 1 ? 3 : 0)
+    assert.equal(game.answer('invalid'), false)
+    if (i < 2) {
       assert.equal(game.begin(), true)
-      game.end(true)
+      game.end(false)
+      assert.equal(game.replaysRemaining, i === 0 ? 5 : 3)
+      for (let replay = 0; replay < (i === 0 ? 2 : 3); replay++) {
+        assert.equal(game.begin(), true)
+        game.end(true)
+      }
+      assert.equal(game.replaysRemaining, i === 0 ? 3 : 0)
     }
+    assert.equal(game.canPlay, i === 0)
     const question = game.question
     assert.equal(game.answer(question.fake.id), true)
     assert.equal(game.streak, i + 1)
-    assert.equal(game.plays, 0)
+    assert.equal(game.hasListened, false)
     assert.notEqual(game.question, question)
   }
   assert.equal(game.begin(), true)
@@ -70,6 +76,7 @@ test('three completed plays per question, continued streak beyond the catalog, a
   assert.equal(game.answer(incorrect), false)
   const retry = new Game()
   assert.equal(retry.streak, 0)
+  assert.equal(retry.replaysRemaining, 5)
   assert.equal(retry.canAnswer, false)
 })
 
