@@ -1,4 +1,5 @@
 import catalog from './catalog.json' with { type: 'json' }
+import audioRejections from './audio-rejections.json' with { type: 'json' }
 
 export const modes = ['words', 'people', 'music'] as const
 export type Mode = typeof modes[number]
@@ -24,12 +25,38 @@ export function shuffle<T>(values: readonly T[], random = Math.random): T[] {
   return result
 }
 
+export function playableVariants(entry: Entry): number[] {
+  return Array.from({ length: entry.variants }, (_, variant) => variant)
+    .filter(variant => !Object.hasOwn(audioRejections.rejected, `${entry.id}-${variant}`))
+}
+
+function assignVariants(entries: readonly Entry[], random: () => number): number[] {
+  const available = entries.map(entry => shuffle(playableVariants(entry), random))
+  const assigned: number[] = []
+  const used = new Set<number>()
+  const assign = (index: number): boolean => {
+    if (index === available.length) return true
+    for (const variant of available[index]) {
+      if (used.has(variant)) continue
+      used.add(variant)
+      assigned[index] = variant
+      if (assign(index + 1)) return true
+      used.delete(variant)
+    }
+    return false
+  }
+
+  if (assign(0)) return assigned
+  return available.map(variants => variants[Math.floor(random() * variants.length)])
+}
+
 export function generateGame(random = Math.random): Question[] {
   return modes.flatMap(mode => {
-    const pool = shuffle<Entry>(catalog[mode], random)
+    const pool = shuffle<Entry>(catalog[mode].filter(entry => playableVariants(entry).length > 0), random)
+    if (pool.length < 15) throw new Error(`Not enough playable ${mode} entries for three questions`)
     return Array.from({ length: 3 }, (_, index) => {
       const [fake, ...heard] = pool.slice(index * 5, index * 5 + 5)
-      const variants = shuffle(Array.from({ length: fake.variants }, (_, i) => i), random)
+      const variants = assignVariants(heard, random)
       return {
         mode, fake,
         tracks: heard.map((entry, i) => ({ entry, variant: variants[i] })),

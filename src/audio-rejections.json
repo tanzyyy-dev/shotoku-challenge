@@ -1,0 +1,1574 @@
+{
+  "rejected": {
+    "people-001-0": {
+      "reason": "ノイズが聞こえる（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "聖徳太子"
+    },
+    "people-001-4": {
+      "reason": "全貌を読み上げる前に途切れる（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "聖徳"
+    },
+    "people-002-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キミコ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キミコ"
+    },
+    "people-002-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キニコ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キニコ"
+    },
+    "people-002-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キミコ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キミコ"
+    },
+    "people-002-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キミコ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キミコ"
+    },
+    "people-002-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キミコ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キミコ"
+    },
+    "people-003-0": {
+      "reason": "放送禁止用語に聞こえる（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "ソガノオマンコー"
+    },
+    "people-003-1": {
+      "reason": "放送禁止用語に聞こえる（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "そばの大まんこ"
+    },
+    "people-003-2": {
+      "reason": "放送禁止用語に聞こえる（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "蘇我の大間子"
+    },
+    "people-003-3": {
+      "reason": "放送禁止用語に聞こえる（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "蘇我能馬子"
+    },
+    "people-003-4": {
+      "reason": "放送禁止用語に聞こえる（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "ソガのおまんこ?"
+    },
+    "people-003-5": {
+      "reason": "放送禁止用語に聞こえる（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "蘇我農マンコ"
+    },
+    "people-004-0": {
+      "reason": "発音不正（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "消滅度"
+    },
+    "people-004-1": {
+      "reason": "発音不正（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "正武天皇"
+    },
+    "people-004-2": {
+      "reason": "発音不正（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "正武天皇"
+    },
+    "people-004-4": {
+      "reason": "発音不正（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "聖武天皇"
+    },
+    "people-004-5": {
+      "reason": "発音不正（ユーザー試聴確認）",
+      "basis": "user_listening_review",
+      "observed": "正武天皇"
+    },
+    "people-005-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「官武天皇。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "官武天皇。"
+    },
+    "people-005-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「カム天皇」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "カム天皇"
+    },
+    "people-006-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「おの」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "おの"
+    },
+    "people-007-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大江の王子」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "大江の王子"
+    },
+    "people-007-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大江の王子」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "大江の王子"
+    },
+    "people-007-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「中野王への王を。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "中野王への王を。"
+    },
+    "people-007-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大江の王子」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "大江の王子"
+    },
+    "people-007-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「応援の王子」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "応援の王子"
+    },
+    "people-009-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「クーケイ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "クーケイ"
+    },
+    "people-011-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「藤原の」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "藤原の"
+    },
+    "people-011-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「藤原も」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "藤原も"
+    },
+    "people-011-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「藤原」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "藤原"
+    },
+    "people-012-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「平野」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "平野"
+    },
+    "people-012-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「平野清盛」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "平野清盛"
+    },
+    "people-012-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「平野清盛」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "平野清盛"
+    },
+    "people-012-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「平野清盛」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "平野清盛"
+    },
+    "people-012-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「平野」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "平野"
+    },
+    "people-012-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「平野清盛」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "平野清盛"
+    },
+    "people-013-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ミナモトノ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ミナモトノ"
+    },
+    "people-013-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「源の」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "源の"
+    },
+    "people-013-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「源」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "源"
+    },
+    "people-014-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「源の」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "源の"
+    },
+    "people-014-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「源之譲」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "源之譲"
+    },
+    "people-014-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「源の」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "源の"
+    },
+    "people-015-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「豪女」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "豪女"
+    },
+    "people-015-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「豊城」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "豊城"
+    },
+    "people-016-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「足利孝氏。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "足利孝氏。"
+    },
+    "people-016-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「足利高雄」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "足利高雄"
+    },
+    "people-016-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「あしかが」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "あしかが"
+    },
+    "people-016-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「足利孝氏」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "足利孝氏"
+    },
+    "people-017-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「足利義美」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "足利義美"
+    },
+    "people-017-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「私は吉光」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "私は吉光"
+    },
+    "people-017-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「アシカが…」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "アシカが…"
+    },
+    "people-019-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「豊臣。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "豊臣。"
+    },
+    "people-020-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「徳川」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "徳川"
+    },
+    "people-021-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「明智」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "明智"
+    },
+    "people-022-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「パケダシンゲン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "パケダシンゲン"
+    },
+    "people-023-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「植杉健進」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "植杉健進"
+    },
+    "people-024-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「政宗」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "政宗"
+    },
+    "people-025-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「さなだ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "さなだ"
+    },
+    "people-026-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「宮本」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "宮本"
+    },
+    "people-026-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「見やも。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "見やも。"
+    },
+    "people-027-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「徳川」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "徳川"
+    },
+    "people-027-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「徳川義姉」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "徳川義姉"
+    },
+    "people-028-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「坂本」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "坂本"
+    },
+    "people-029-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「最後。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "最後。"
+    },
+    "people-029-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「最後」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "最後"
+    },
+    "people-030-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「初回収。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "初回収。"
+    },
+    "people-030-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「初回収」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "初回収"
+    },
+    "people-030-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「回収」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "回収"
+    },
+    "people-031-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「本堂勇」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "本堂勇"
+    },
+    "people-031-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「近藤勲」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "近藤勲"
+    },
+    "people-032-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キジカカトシゾウ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キジカカトシゾウ"
+    },
+    "people-032-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キジカタ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キジカタ"
+    },
+    "people-032-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「いじかたと、と、としぞう。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "いじかたと、と、としぞう。"
+    },
+    "people-032-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「土方と志蔵」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "土方と志蔵"
+    },
+    "people-033-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「高杉。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "高杉。"
+    },
+    "people-035-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「伊藤を。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "伊藤を。"
+    },
+    "people-036-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「渋沢 エイ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "渋沢 エイ"
+    },
+    "people-037-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「福沢幸知」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "福沢幸知"
+    },
+    "people-037-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「福沢幸一」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "福沢幸一"
+    },
+    "people-038-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「須田梅子」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "須田梅子"
+    },
+    "people-039-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ナポレオム」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ナポレオム"
+    },
+    "people-040-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「クレオパラ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "クレオパラ"
+    },
+    "people-041-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「リンカー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "リンカー"
+    },
+    "people-041-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ビンカーン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ビンカーン"
+    },
+    "people-042-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ガンジアージー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ガンジアージー"
+    },
+    "people-043-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「チャンネルアルク」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "チャンネルアルク"
+    },
+    "people-044-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「野口秀夫」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "野口秀夫"
+    },
+    "people-044-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「のうち。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "のうち。"
+    },
+    "people-044-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「野口。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "野口。"
+    },
+    "people-045-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「北里。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "北里。"
+    },
+    "people-045-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「北里志バサブロー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "北里志バサブロー"
+    },
+    "people-045-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「たさっと」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "たさっと"
+    },
+    "people-045-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「北里」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "北里"
+    },
+    "people-045-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「北里柴桜」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "北里柴桜"
+    },
+    "people-046-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「床は秀樹。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "床は秀樹。"
+    },
+    "people-046-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ゆかわひぃえきえき。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ゆかわひぃえきえき。"
+    },
+    "people-047-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「山中真也」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "山中真也"
+    },
+    "people-047-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「山中真也」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "山中真也"
+    },
+    "people-047-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「山中真也」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "山中真也"
+    },
+    "people-047-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「山中」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "山中"
+    },
+    "people-047-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ヤマナタシンや」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ヤマナタシンや"
+    },
+    "people-047-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「山中」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "山中"
+    },
+    "people-048-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「入魂」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "入魂"
+    },
+    "people-049-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「アイスタイン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "アイスタイン"
+    },
+    "people-050-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ガリレ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ガリレ"
+    },
+    "people-052-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「エディソーム」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "エディソーム"
+    },
+    "people-053-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キュウリー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キュウリー"
+    },
+    "people-053-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キューディー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キューディー"
+    },
+    "people-053-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キュウリー夫人」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キュウリー夫人"
+    },
+    "people-053-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キュウリ夫人」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キュウリ夫人"
+    },
+    "people-053-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キュウリーフジ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キュウリーフジ"
+    },
+    "people-054-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「杉田原発」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "杉田原発"
+    },
+    "people-054-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「杉田原博」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "杉田原博"
+    },
+    "people-054-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「杉田原白」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "杉田原白"
+    },
+    "people-054-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「杉田原発」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "杉田原発"
+    },
+    "people-055-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「井の歌だか。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "井の歌だか。"
+    },
+    "people-055-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「井野宇田鷹」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "井野宇田鷹"
+    },
+    "people-055-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「イノウタガタカ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "イノウタガタカ"
+    },
+    "people-056-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ボブ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ボブ"
+    },
+    "people-056-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「パーブル」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "パーブル"
+    },
+    "people-056-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「パブル」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "パブル"
+    },
+    "people-056-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ファブ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ファブ"
+    },
+    "people-056-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「パーブル。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "パーブル。"
+    },
+    "people-058-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「コペルニック」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "コペルニック"
+    },
+    "people-060-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「紫色部」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "紫色部"
+    },
+    "people-060-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「紫色部」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "紫色部"
+    },
+    "people-060-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「紫色部」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "紫色部"
+    },
+    "people-060-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「紫色部。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "紫色部。"
+    },
+    "people-060-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ムラサキシック」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ムラサキシック"
+    },
+    "people-061-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「せいしょー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "せいしょー"
+    },
+    "people-061-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「清掃な言」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "清掃な言"
+    },
+    "people-061-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「清掃納言」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "清掃納言"
+    },
+    "people-061-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「聖書を」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "聖書を"
+    },
+    "people-062-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「待つ場所」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "待つ場所"
+    },
+    "people-063-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「小林さ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "小林さ"
+    },
+    "people-063-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「小林」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "小林"
+    },
+    "people-063-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「小林」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "小林"
+    },
+    "people-064-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「よさぶそむ。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "よさぶそむ。"
+    },
+    "people-065-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「マサオカシーキー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "マサオカシーキー"
+    },
+    "people-067-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「森鴎貝」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "森鴎貝"
+    },
+    "people-067-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「森鴎貝」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "森鴎貝"
+    },
+    "people-067-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「森鴎貝。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "森鴎貝。"
+    },
+    "people-067-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「森鴎貝」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "森鴎貝"
+    },
+    "people-068-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「芥川」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "芥川"
+    },
+    "people-068-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「芥川」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "芥川"
+    },
+    "people-069-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ダザイム」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ダザイム"
+    },
+    "people-070-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「宮沢返事」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "宮沢返事"
+    },
+    "people-070-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「宮沢刑事」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "宮沢刑事"
+    },
+    "people-070-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「宮座」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "宮座"
+    },
+    "people-071-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「樋口一夫」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "樋口一夫"
+    },
+    "people-071-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「樋口一応」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "樋口一応"
+    },
+    "people-071-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「井口一陽」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "井口一陽"
+    },
+    "people-071-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「樋口一応。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "樋口一応。"
+    },
+    "people-071-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「樋口一郎」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "樋口一郎"
+    },
+    "people-073-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「川場」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "川場"
+    },
+    "people-073-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「川端谷なり」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "川端谷なり"
+    },
+    "people-074-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「一鹿北斎」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "一鹿北斎"
+    },
+    "people-074-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「葛飾花法」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "葛飾花法"
+    },
+    "people-074-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「葛飾」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "葛飾"
+    },
+    "people-075-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「歌川」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "歌川"
+    },
+    "people-075-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「宇田川広重」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "宇田川広重"
+    },
+    "people-075-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「宇田川弘重」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "宇田川弘重"
+    },
+    "people-075-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「歌がわ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "歌がわ"
+    },
+    "people-077-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「手塚」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "手塚"
+    },
+    "people-078-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「宮崎」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "宮崎"
+    },
+    "people-078-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「宮崎早男」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "宮崎早男"
+    },
+    "people-079-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「黒沢晶」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "黒沢晶"
+    },
+    "people-079-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「黒沢晶。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "黒沢晶。"
+    },
+    "people-080-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「カラスの方」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "カラスの方"
+    },
+    "people-081-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ごはん」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ごはん"
+    },
+    "people-081-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「5歩」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "5歩"
+    },
+    "people-081-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「おほ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "おほ"
+    },
+    "people-082-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「もうね。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "もうね。"
+    },
+    "people-082-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「もうね。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "もうね。"
+    },
+    "people-082-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「もうね。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "もうね。"
+    },
+    "people-082-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「もうね。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "もうね。"
+    },
+    "people-082-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「もうねえ。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "もうねえ。"
+    },
+    "people-083-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「だふういんち。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "だふういんち。"
+    },
+    "people-083-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「だふいんき」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "だふいんき"
+    },
+    "people-083-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「だふんち。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "だふんち。"
+    },
+    "people-083-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「だふんじ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "だふんじ"
+    },
+    "people-083-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ダフインチ。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ダフインチ。"
+    },
+    "people-083-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ラフインチー。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ラフインチー。"
+    },
+    "people-084-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「シェイク」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "シェイク"
+    },
+    "people-085-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「モーツアルト。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "モーツアルト。"
+    },
+    "people-085-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「もうつあると」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "もうつあると"
+    },
+    "people-085-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「モーツアルト」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "モーツアルト"
+    },
+    "people-085-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「モーツアルト」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "モーツアルト"
+    },
+    "people-086-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「米東園。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "米東園。"
+    },
+    "people-086-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「冷凍弁。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "冷凍弁。"
+    },
+    "people-086-2": {
+      "reason": "自動文字起こしが想定読みと不一致（優先確認対象）。結果「Bethofen」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "Bethofen"
+    },
+    "people-086-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ベートーベン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ベートーベン"
+    },
+    "people-086-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ベートフェン。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ベートフェン。"
+    },
+    "people-086-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ゲイトーポー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ゲイトーポー"
+    },
+    "people-087-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「そぱん」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "そぱん"
+    },
+    "people-087-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ショーパン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ショーパン"
+    },
+    "people-087-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「シャオバン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "シャオバン"
+    },
+    "people-088-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「バハ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "バハ"
+    },
+    "people-089-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「チャイコース」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "チャイコース"
+    },
+    "people-091-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「一路」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "一路"
+    },
+    "people-092-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「王宇佐田春」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "王宇佐田春"
+    },
+    "people-092-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大貞治」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "大貞治"
+    },
+    "people-092-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大貞春。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "大貞春。"
+    },
+    "people-092-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「オール」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "オール"
+    },
+    "people-093-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「長島」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "長島"
+    },
+    "people-093-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「流し」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "流し"
+    },
+    "people-094-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「松井秀樹木」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "松井秀樹木"
+    },
+    "people-095-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ハニュウユズル」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ハニュウユズル"
+    },
+    "people-095-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ハニューゆずる」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ハニューゆずる"
+    },
+    "people-095-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「羽生譲る。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "羽生譲る。"
+    },
+    "people-095-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「羽生譲る。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "羽生譲る。"
+    },
+    "people-095-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ハニューゆずる」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ハニューゆずる"
+    },
+    "people-095-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ハニュー譲る」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ハニュー譲る"
+    },
+    "people-096-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「あさだまを。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "あさだまを。"
+    },
+    "people-096-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「浅玉を。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "浅玉を。"
+    },
+    "people-096-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「朝玉を」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "朝玉を"
+    },
+    "people-099-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「たかは」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "たかは"
+    },
+    "people-100-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「北島」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "北島"
+    },
+    "people-100-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「タジマー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "タジマー"
+    },
+    "people-101-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大魚を。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "大魚を。"
+    },
+    "people-101-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大さらのお耳」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "大さらのお耳"
+    },
+    "people-101-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「おおっ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "おおっ"
+    },
+    "people-101-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「お、大坂直美。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "お、大坂直美。"
+    },
+    "people-101-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「こう」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "こう"
+    },
+    "people-102-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「錦織慶」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "錦織慶"
+    },
+    "people-102-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「錦織系」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "錦織系"
+    },
+    "people-102-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「西堀系」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "西堀系"
+    },
+    "people-102-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「錦織刑」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "錦織刑"
+    },
+    "people-102-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「錦織刑」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "錦織刑"
+    },
+    "people-102-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「錦織系」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "錦織系"
+    },
+    "words-003-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「たむ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "たむ"
+    },
+    "words-003-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「パヌキ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "パヌキ"
+    },
+    "words-004-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「どうも」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "どうも"
+    },
+    "words-004-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ドル」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ドル"
+    },
+    "words-004-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「そう。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "そう。"
+    },
+    "words-005-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キーティーン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キーティーン"
+    },
+    "words-008-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ラカーミー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ラカーミー"
+    },
+    "words-009-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「クジイラ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "クジイラ"
+    },
+    "words-010-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ズルメ。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ズルメ。"
+    },
+    "words-010-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ツバメー!」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ツバメー!"
+    },
+    "words-013-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ペンゲン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ペンゲン"
+    },
+    "words-016-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キマワリ。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キマワリ。"
+    },
+    "words-016-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キマワリ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キマワリ"
+    },
+    "words-016-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「しまわり」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "しまわり"
+    },
+    "words-016-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「気まわり」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "気まわり"
+    },
+    "words-019-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「朝が青」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "朝が青"
+    },
+    "words-021-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「つみれ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "つみれ"
+    },
+    "words-021-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「積み入れ!」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "積み入れ!"
+    },
+    "words-022-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「モミージ。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "モミージ。"
+    },
+    "words-023-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「胃腸を。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "胃腸を。"
+    },
+    "words-023-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「胃腸を」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "胃腸を"
+    },
+    "words-023-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「一応」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "一応"
+    },
+    "words-024-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「パッケ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "パッケ"
+    },
+    "words-024-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「だけ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "だけ"
+    },
+    "words-029-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「にかん」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "にかん"
+    },
+    "words-029-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「2巻」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "2巻"
+    },
+    "words-029-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「にかん」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "にかん"
+    },
+    "words-029-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「2カム。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "2カム。"
+    },
+    "words-033-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「追加。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "追加。"
+    },
+    "words-033-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「追加。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "追加。"
+    },
+    "words-034-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「メロム」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "メロム"
+    },
+    "words-034-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「メロム」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "メロム"
+    },
+    "words-034-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ネーロン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ネーロン"
+    },
+    "words-037-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「玉ねぎ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "玉ねぎ"
+    },
+    "words-037-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「玉ねぎ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "玉ねぎ"
+    },
+    "words-040-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「相場」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "相場"
+    },
+    "words-040-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ソーバ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ソーバ"
+    },
+    "words-040-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「相場」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "相場"
+    },
+    "words-046-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「かぼうちゃ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "かぼうちゃ"
+    },
+    "words-046-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「かぼうちゃ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "かぼうちゃ"
+    },
+    "words-046-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「かぼうちゃ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "かぼうちゃ"
+    },
+    "words-047-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ちゅうり」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ちゅうり"
+    },
+    "words-047-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「倒入れ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "倒入れ"
+    },
+    "words-047-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キューリー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キューリー"
+    },
+    "words-047-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キューティ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "キューティ"
+    },
+    "words-049-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「あまねぎ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "あまねぎ"
+    },
+    "words-054-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大勢」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "大勢"
+    },
+    "words-060-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「小案」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "小案"
+    },
+    "words-060-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ちゃおわん」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ちゃおわん"
+    },
+    "words-060-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「チャオアム」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "チャオアム"
+    },
+    "words-060-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ちゃおわん」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ちゃおわん"
+    },
+    "words-062-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「フライトー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "フライトー"
+    },
+    "words-062-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「すいちょ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "すいちょ"
+    },
+    "words-062-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「追悼。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "追悼。"
+    },
+    "words-063-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「かあき」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "かあき"
+    },
+    "words-065-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「枕荒」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "枕荒"
+    },
+    "words-066-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「まあ、ふっ!」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "まあ、ふっ!"
+    },
+    "words-067-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「たいよ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "たいよ"
+    },
+    "words-068-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「好き。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "好き。"
+    },
+    "words-068-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「つつき」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "つつき"
+    },
+    "words-070-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「無駄音」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "無駄音"
+    },
+    "words-071-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「アーメン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "アーメン"
+    },
+    "words-071-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「アメン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "アメン"
+    },
+    "words-071-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「あ、あめ。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "あ、あめ。"
+    },
+    "words-071-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「アーメン」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "アーメン"
+    },
+    "words-072-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ユッキー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ユッキー"
+    },
+    "words-072-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「勇気。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "勇気。"
+    },
+    "words-074-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「右肩。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "右肩。"
+    },
+    "words-080-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「毛利」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "毛利"
+    },
+    "words-086-0": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「バース。」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "バース。"
+    },
+    "words-086-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ボス」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ボス"
+    },
+    "words-086-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ばばっ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ばばっ"
+    },
+    "words-087-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「後期」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "後期"
+    },
+    "words-087-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「コールキー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "コールキー"
+    },
+    "words-087-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「後期」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "後期"
+    },
+    "words-087-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「シコーク」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "シコーク"
+    },
+    "words-091-2": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「学校を」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "学校を"
+    },
+    "words-093-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ご応援」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ご応援"
+    },
+    "words-096-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ジンジャー」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "ジンジャー"
+    },
+    "words-096-5": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「金じゃ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "金じゃ"
+    },
+    "words-097-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「あかん」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "あかん"
+    },
+    "words-097-3": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「エキキ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "エキキ"
+    },
+    "words-099-1": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「10センチ」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "10センチ"
+    },
+    "words-099-4": {
+      "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「オンセム」。人の確認まで出題から隔離。",
+      "basis": "whisper_mismatch",
+      "observed": "オンセム"
+    }
+  }
+}
