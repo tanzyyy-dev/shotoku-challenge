@@ -1,0 +1,31 @@
+:root { font-family: system-ui, sans-serif; color: #2c2319; background: #f4ecda; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100%, 46rem); padding: 1.5rem 1rem 3rem; margin: auto; }
+header a { color: #754237; }
+h1, h2, p { margin: .55rem 0; }
+h1 { font-size: clamp(1.65rem, 5vw, 2.15rem); }
+h2 { font-size: clamp(1.7rem, 6vw, 2.5rem); }
+.progress, .clip { background: #fffaf0; border: 1px solid #b6a083; border-radius: .35rem; padding: .9rem; margin-block: 1.1rem; }
+progress { display: block; width: 100%; margin: .6rem 0 .85rem; accent-color: #694a2e; }
+.row { display: flex; gap: .55rem; flex-wrap: wrap; align-items: center; }
+button, .file { min-height: 44px; border: 1px solid #a58b6b; border-radius: .25rem; padding: .45rem .8rem; font: inherit; color: inherit; background: #fff8e7; cursor: pointer; }
+button:hover:not(:disabled), .file:hover { background: #efdfc2; }
+button:disabled { opacity: .48; cursor: default; }
+.file { display: inline-flex; align-items: center; position: relative; }
+.file input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+:focus-visible, .file:focus-within { outline: 2px solid #913d27; outline-offset: 3px; }
+#save-status, #filename, #audio-status, .keys { font-size: .88rem; color: #685645; }
+.filters { display: grid; grid-template-columns: minmax(5.5rem, .65fr) minmax(0, 2fr); gap: .65rem; }
+.filters .jump { grid-column: 1 / -1; }
+select, input[type="search"], #reason { display: block; width: 100%; margin-top: .25rem; min-height: 44px; border: 1px solid #a58b6b; border-radius: .25rem; padding: .4rem; background: white; color: inherit; font: inherit; }
+.navigation { justify-content: space-between; border-bottom: 1px solid #d5c6ac; padding-bottom: .55rem; }
+.playback { margin-top: .8rem; }
+audio { width: 100%; margin-top: .6rem; }
+#reason-label { display: block; margin-block: .7rem; }
+.actions button { flex: 1 0 auto; }
+#play { color: #fff6e4; background: #5c422e; }
+#ok { color: white; background: #335943; border-color: #335943; }
+#ng { color: white; background: #82352d; border-color: #82352d; }
+#play:hover, #ok:hover, #ng:hover { filter: brightness(1.12); }
+kbd { font: inherit; border: 1px solid currentColor; border-radius: .2rem; padding: .08em .25em; }

@@ -23,6 +23,10 @@ npm run test:e2e
 
 Playwrightはビルド済みの `dist/` をテスト用サーバーの `/shotoku-challenge/` で配信します。Google Chromeのインストールが必要です。Microsoft Edgeがインストール済みなら `TEST_EDGE=1 npm run test:e2e -- --project=edge` でも実行できます。テスト内容、画面監査、容量の計測結果は [品質記録](docs/quality.md) にあります。
 
+## 単語音声の試聴
+
+ゲームと同じURLの末尾に `review.html` を付けると、現在出題に使われる音声を1件ずつ聴けます。スペースで再生、1でOK、2でNG、左右の矢印キーで移動します。途中の判定はブラウザに保存されます。「判定ファイルを保存」で書き出したJSONは、チャットへの添付や別ブラウザでの試聴再開に使えます。試聴ページの判定は出題データへ自動反映されません。
+
 ## GitHub Pages
 
 GitHubリポジトリの **Settings → Pages → Build and deployment → Source** に **GitHub Actions** を指定します。`main` に反映するか、Actions の **GitHub Pages** から `main` を指定して実行すると、テスト・ビルドを経て公開されます。現行のOGP画像URLは `https://tanzyyy-dev.github.io/shotoku-challenge/` を基準にしています。別の公開先では `index.html` の `og:image` を変更してください。 [GitHub Pagesの公式手順](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
