@@ -1,5 +1,6 @@
 import catalog from './catalog.json' with { type: 'json' }
 import audioRejections from './audio-rejections.json' with { type: 'json' }
+import audioApprovals from './audio-approvals.json' with { type: 'json' }
 
 export type Entry = { id: string; label: string; variants: number }
 export type Track = { entry: Entry; variant: number }
@@ -27,7 +28,10 @@ export function shuffle<T>(values: readonly T[], random = Math.random): T[] {
 
 export function playableVariants(entry: Entry): number[] {
   return Array.from({ length: entry.variants }, (_, variant) => variant)
-    .filter(variant => !Object.hasOwn(audioRejections.rejected, `${entry.id}-${variant}`))
+    .filter(variant => {
+      const id = `${entry.id}-${variant}`
+      return Object.hasOwn(audioApprovals, id) && !Object.hasOwn(audioRejections.rejected, id)
+    })
 }
 
 function selectTracks(pool: readonly Entry[], random: () => number): Track[] {

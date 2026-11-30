@@ -1150,6 +1150,21 @@
       "basis": "whisper_mismatch",
       "observed": "錦織系"
     },
+    "words-002-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-002-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-002-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-003-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「たむ」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
@@ -1175,20 +1190,80 @@
       "basis": "whisper_mismatch",
       "observed": "そう。"
     },
+    "words-005-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-005-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-005-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-005-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-005-5": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キーティーン」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "キーティーン"
+    },
+    "words-006-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-006-2": {
       "reason": "音声後半の1190ms付近に、80msの間隔を挟む約210msの音。他の声と比べ発声のつながりが異なるため保留。",
       "basis": "word_waveform_hold",
       "observed": "シマウマ"
     },
+    "words-006-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-007-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-008-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ラカーミー」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "ラカーミー"
+    },
+    "words-008-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-008-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-008-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-008-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-008-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-009-0": {
       "reason": "音声後半の640ms付近に、100msの間隔を挟む約1320msの音。他の声と比べ発声のつながりが異なるため保留。",
@@ -1210,10 +1285,20 @@
       "basis": "whisper_mismatch",
       "observed": "ズルメ。"
     },
+    "words-010-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-010-5": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ツバメー!」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "ツバメー!"
+    },
+    "words-011-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-012-2": {
       "reason": "音声後半の1130ms付近に、240msの間隔を挟む約160msの音。他の声と比べ発声のつながりが異なるため保留。",
@@ -1224,6 +1309,16 @@
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ペンゲン」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "ペンゲン"
+    },
+    "words-013-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-015-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-016-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「キマワリ。」。人の確認まで出題から隔離。",
@@ -1245,15 +1340,55 @@
       "basis": "whisper_mismatch",
       "observed": "気まわり"
     },
+    "words-017-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-017-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-017-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-017-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-017-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-017-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-018-0": {
       "reason": "音声後半の710ms付近に、140msの間隔を挟む約110msの音。他の声と比べ発声のつながりが異なるため保留。",
       "basis": "word_waveform_hold",
       "observed": "タンポポ"
     },
+    "words-018-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-019-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「朝が青」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "朝が青"
+    },
+    "words-019-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-021-1": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「つみれ」。人の確認まで出題から隔離。",
@@ -1264,6 +1399,11 @@
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「積み入れ!」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "積み入れ!"
+    },
+    "words-021-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-022-3": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「モミージ。」。人の確認まで出題から隔離。",
@@ -1284,6 +1424,11 @@
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「一応」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "一応"
+    },
+    "words-023-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-023-5": {
       "reason": "音声後半の960ms付近に、170msの間隔を挟む約120msの音。他の声と比べ発声のつながりが異なるため保留。",
@@ -1320,6 +1465,31 @@
       "basis": "reported_word_hold",
       "observed": "竹"
     },
+    "words-025-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-025-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-026-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-027-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-028-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-029-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「にかん」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
@@ -1339,6 +1509,16 @@
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「2カム。」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "2カム。"
+    },
+    "words-029-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-031-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-033-1": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「追加。」。人の確認まで出題から隔離。",
@@ -1360,30 +1540,85 @@
       "basis": "whisper_mismatch",
       "observed": "メロム"
     },
+    "words-034-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-034-2": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「メロム」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "メロム"
+    },
+    "words-034-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-034-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-034-5": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ネーロン」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "ネーロン"
     },
+    "words-035-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-035-1": {
       "reason": "音声後半の880ms付近に、340msの間隔を挟む約80msの音。他の声と比べ発声のつながりが異なるため保留。",
       "basis": "word_waveform_hold",
       "observed": "モモ!"
+    },
+    "words-035-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-035-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-035-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-035-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-036-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-037-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「玉ねぎ」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "玉ねぎ"
     },
+    "words-037-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-037-4": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「玉ねぎ」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "玉ねぎ"
+    },
+    "words-039-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-040-1": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「相場」。人の確認まで出題から隔離。",
@@ -1400,10 +1635,50 @@
       "basis": "whisper_mismatch",
       "observed": "相場"
     },
+    "words-042-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-042-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-043-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-043-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-043-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-044-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-044-5": {
       "reason": "音声後半の1000ms付近に、360msの間隔を挟む約80msの音。他の声と比べ発声のつながりが異なるため保留。",
       "basis": "word_waveform_hold",
       "observed": "大根"
+    },
+    "words-045-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-045-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-046-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「かぼうちゃ」。人の確認まで出題から隔離。",
@@ -1450,10 +1725,30 @@
       "basis": "whisper_mismatch",
       "observed": "あまねぎ"
     },
+    "words-050-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-050-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-050-4": {
       "reason": "音声後半の870ms付近に、330msの間隔を挟む約70msの音。他の声と比べ発声のつながりが異なるため保留。",
       "basis": "word_waveform_hold",
       "observed": "時計"
+    },
+    "words-051-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-051-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-052-0": {
       "reason": "冒頭のノイズの報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
@@ -1485,15 +1780,65 @@
       "basis": "reported_word_hold",
       "observed": "消しゴム"
     },
+    "words-053-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-053-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-054-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大勢」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "大勢"
     },
+    "words-054-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-054-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-054-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-056-1": {
       "reason": "音声後半の580ms付近に、400msの間隔を挟む約320msの音。他の声と比べ発声のつながりが異なるため保留。",
       "basis": "word_waveform_hold",
       "observed": "手袋"
+    },
+    "words-056-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-057-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-058-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-058-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-058-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-060-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「小案」。人の確認まで出題から隔離。",
@@ -1515,6 +1860,16 @@
       "basis": "whisper_mismatch",
       "observed": "ちゃおわん"
     },
+    "words-061-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-061-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-062-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「フライトー」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
@@ -1530,30 +1885,75 @@
       "basis": "whisper_mismatch",
       "observed": "追悼。"
     },
+    "words-063-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-063-4": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「かあき」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "かあき"
+    },
+    "words-064-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-065-3": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「枕荒」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "枕荒"
     },
+    "words-065-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-066-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-066-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-066-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-066-3": {
       "reason": "音声後半の660ms付近に、110msの間隔を挟む約330msの音。他の声と比べ発声のつながりが異なるため保留。",
       "basis": "word_waveform_hold",
       "observed": "毛布"
+    },
+    "words-066-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-066-5": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「まあ、ふっ!」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "まあ、ふっ!"
     },
+    "words-067-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-067-3": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「たいよ」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "たいよ"
+    },
+    "words-067-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-068-2": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「好き。」。人の確認まで出題から隔離。",
@@ -1569,6 +1969,11 @@
       "reason": "長さが1.90秒で、他の声の中央値0.55秒を大きく超えるため、冗長な発声や余分な音の疑い。",
       "basis": "word_waveform_hold",
       "observed": "星"
+    },
+    "words-070-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-070-2": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「無駄音」。人の確認まで出題から隔離。",
@@ -1600,6 +2005,21 @@
       "basis": "whisper_mismatch",
       "observed": "アーメン"
     },
+    "words-072-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-072-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-072-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-072-3": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ユッキー」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
@@ -1609,6 +2029,16 @@
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「勇気。」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "勇気。"
+    },
+    "words-072-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-074-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-074-1": {
       "reason": "音声後半の910ms付近に、230msの間隔を挟む約210msの音。他の声と比べ発声のつながりが異なるため保留。",
@@ -1620,6 +2050,71 @@
       "basis": "whisper_mismatch",
       "observed": "右肩。"
     },
+    "words-075-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-075-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-075-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-075-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-075-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-076-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-076-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-076-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-076-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-077-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-079-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-080-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-080-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-080-2": {
       "reason": "音声後半の710ms付近に、340msの間隔を挟む約80msの音。他の声と比べ発声のつながりが異なるため保留。",
       "basis": "word_waveform_hold",
@@ -1629,6 +2124,46 @@
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「毛利」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "毛利"
+    },
+    "words-080-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-084-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-084-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-084-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-085-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-085-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-085-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-085-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-086-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「バース。」。人の確認まで出題から隔離。",
@@ -1680,20 +2215,65 @@
       "basis": "whisper_mismatch",
       "observed": "シコーク"
     },
+    "words-088-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-088-2": {
       "reason": "音声後半の820ms付近に、80msの間隔を挟む約100msの音。他の声と比べ発声のつながりが異なるため保留。",
       "basis": "word_waveform_hold",
       "observed": "船"
+    },
+    "words-088-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-088-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-089-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-089-2": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-089-3": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-091-2": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「学校を」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "学校を"
     },
+    "words-091-5": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
+    "words-093-1": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
+    },
     "words-093-3": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ご応援」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "ご応援"
+    },
+    "words-094-4": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-096-1": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「ジンジャー」。人の確認まで出題から隔離。",
@@ -1739,6 +2319,11 @@
       "reason": "発音不正の報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
       "basis": "reported_word_hold",
       "observed": "駅"
+    },
+    "words-098-0": {
+      "reason": "ユーザーの試聴判定でNG。",
+      "basis": "user_listening_review",
+      "observed": ""
     },
     "words-099-1": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「10センチ」。人の確認まで出題から隔離。",
