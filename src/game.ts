@@ -8,6 +8,14 @@ export type Answer = { question: Question; choice: Entry }
 export const trackCount = 3
 export const maxPlays = 3
 
+export function titleFor(streak: number): string {
+  if (streak >= 100) return '聴覚最強生物'
+  if (streak >= 50) return '神の耳を持つ者'
+  if (streak >= 30) return '聖徳太子を超えし者'
+  if (streak >= 10) return '聖徳太子の生まれ変わり'
+  return '凡人'
+}
+
 export function shuffle<T>(values: readonly T[], random = Math.random): T[] {
   const result = [...values]
   for (let i = result.length - 1; i > 0; i--) {

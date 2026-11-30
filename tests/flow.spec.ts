@@ -58,9 +58,9 @@ test('countdown, three synchronized words, streak ends on a miss, review, PNG an
     await play(page).click()
     await expect(play(page)).toBeDisabled()
     await expect(confirm(page)).toBeDisabled()
-    await expect(play(page)).toHaveText('3')
-    await expect(play(page)).toHaveText('2')
-    await expect(play(page)).toHaveText('1')
+    await expect(page.locator('#stage-cue')).toHaveText('3')
+    await expect(page.locator('#stage-cue')).toHaveText('2')
+    await expect(page.locator('#stage-cue')).toHaveText('1')
     expect(await page.evaluate(() => Reflect.get(window, 'audioStarts').length)).toBe(timeCount)
     await expect(options(page).first()).toBeEnabled()
     const times = await page.evaluate(() => Reflect.get(window, 'audioStarts') as number[])
@@ -72,7 +72,7 @@ test('countdown, three synchronized words, streak ends on a miss, review, PNG an
       for (let replay = 0; replay < 2; replay++) {
         await play(page).click()
         await expect(confirm(page)).toBeDisabled()
-        await expect(play(page)).toHaveText('3')
+        await expect(page.locator('#stage-cue')).toHaveText('3')
         await expect(confirm(page)).toBeEnabled()
       }
       await expect(play(page)).toHaveText('再生終了')

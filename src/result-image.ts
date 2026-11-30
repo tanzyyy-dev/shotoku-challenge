@@ -1,6 +1,8 @@
 import { asset } from './audio'
+import { titleFor } from './game'
 
 export async function resultImage(streak: number): Promise<Blob> {
+  const title = titleFor(streak)
   const [art] = await Promise.all([
     new Promise<HTMLImageElement>((resolve, reject) => {
       const img = new Image()
@@ -8,7 +10,7 @@ export async function resultImage(streak: number): Promise<Blob> {
       img.onerror = reject
       img.src = asset('art/court.webp')
     }),
-    document.fonts.load('700 60px "Court Serif"', '聖徳太子ゲーム問連続正解'),
+    document.fonts.load('700 60px "Court Serif"', '聖徳太子ゲーム問連続正解' + title),
   ])
   const canvas = document.createElement('canvas')
   canvas.width = 1200
@@ -36,8 +38,13 @@ export async function resultImage(streak: number): Promise<Blob> {
     ctx.fillText(value, x, y, 960)
   }
   text('聖徳太子ゲーム', 56, 600, 155)
-  text(String(streak), 236, 600, 510)
-  text('問連続正解', 68, 600, 720, '#ddb783')
+  text(String(streak), 236, 600, 493)
+  text('問連続正解', 58, 600, 665, '#ddb783')
+  ctx.strokeStyle = '#a78a57'
+  ctx.strokeRect(136, 769, 928, 182)
+  ctx.strokeStyle = '#a78a5780'
+  ctx.strokeRect(145, 778, 910, 164)
+  text(title, 74, 600, 860)
   return new Promise((resolve, reject) => {
     canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('PNG encode failed')), 'image/png')
   })

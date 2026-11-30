@@ -143,6 +143,29 @@ def render_music(entries):
     encode(OUTPUT / "opening.mp3", bed * np.sin(np.pi*t/4)**2)
 
 
+def render_verdicts():
+    # Bright plucked strings for a correct answer, low drum strikes for a miss.
+    positive = np.zeros(round(.86 * RATE))
+    t = np.arange(round(.52 * RATE))/RATE
+    for offset, midi in ((0, 69), (.12, 74), (.25, 81)):
+        freq = 440 * 2**((midi - 69)/12)
+        pluck = np.sin(2*np.pi*freq*t) + .34*np.sin(4*np.pi*freq*t) + .15*np.sin(6*np.pi*freq*t)
+        start = round(offset * RATE)
+        positive[start:start+len(t)] += pluck * np.minimum(t/.003, 1) * np.exp(-11*t)
+    encode(OUTPUT / "answer-correct.mp3", positive)
+
+    negative = np.zeros(round(.86 * RATE))
+    t = np.arange(round(.56 * RATE))/RATE
+    rng = np.random.default_rng(79)
+    for offset, freq, level in ((0, 104, .7), (.20, 77, 1)):
+        phase = 2*np.pi*(freq*t + 2*(1 - np.exp(-18*t)))
+        drum = np.sin(phase) + .28*np.sin(2.43*phase) + .13*np.sin(3.47*phase)
+        drum += .14*rng.uniform(-1, 1, len(t)) * np.exp(-64*t)
+        start = round(offset * RATE)
+        negative[start:start+len(t)] += level * drum * np.minimum(t/.004, 1) * np.exp(-9*t)
+    encode(OUTPUT / "answer-wrong.mp3", negative)
+
+
 def render_speech(entries, force, part, start, limit):
     from mlx_audio.tts.utils import load_model
 
@@ -216,7 +239,7 @@ def clean_existing_speech():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("task", choices=["catalog", "music", "speech", "check", "clean-speech"])
+    parser.add_argument("task", choices=["catalog", "music", "verdicts", "speech", "check", "clean-speech"])
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--part", default="all", choices=["all", "intro", "words", "people"])
     parser.add_argument("--start", type=int, default=0)
@@ -230,13 +253,15 @@ def main():
         (ROOT / "src/intro.json").write_text(json.dumps(INTRO, ensure_ascii=False, indent=2)+"\n")
     elif args.task == "music":
         render_music(entries)
+    elif args.task == "verdicts":
+        render_verdicts()
     elif args.task == "speech":
         render_speech(entries, args.force, args.part, args.start, args.limit)
     elif args.task == "clean-speech":
         clean_existing_speech()
     else:
         targets = [f"{e['id']}-{v}" for group in entries.values() for e in group for v in range(e["variants"])]
-        targets.extend([f"intro-{i}" for i in range(len(INTRO))] + ["turn", "opening"])
+        targets.extend([f"intro-{i}" for i in range(len(INTRO))] + ["turn", "opening", "answer-correct", "answer-wrong"])
         missing = [name for name in targets if not (OUTPUT / f"{name}.mp3").is_file()]
         if missing:
             raise SystemExit(f"{len(missing)} missing audio files, first: {', '.join(missing[:8])}")

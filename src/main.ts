@@ -1,6 +1,6 @@
 import './style.css'
 import { AudioEngine, asset, fileFor } from './audio'
-import { Game, maxPlays, trackCount } from './game'
+import { Game, maxPlays, titleFor, trackCount } from './game'
 import { resultImage } from './result-image'
 import subtitles from './intro.json'
 
@@ -12,6 +12,7 @@ const numerals = ['一', '二', '三', '四']
 const narrationPausesMs = [1100, 1300]
 let game: Game
 let selected = ''
+let judging = false
 let screen: 'home' | 'opening' | 'title' | 'game' | 'result' = 'home'
 let scene = 0
 let volume = 80
@@ -124,7 +125,10 @@ function startGame() {
   audio.stop()
   reviewButton = undefined
   game = new Game()
-  void audio.unlock().then(preload).catch(() => {})
+  void audio.unlock().then(() => {
+    preload()
+    audio.preload(['answer-correct', 'answer-wrong'])
+  }).catch(() => {})
   renderQuestion()
 }
 
@@ -141,6 +145,7 @@ function ripples() {
 function renderQuestion() {
   screen = 'game'
   selected = ''
+  judging = false
   const question = game.question!
   app.innerHTML = `<div class="play-shell"><div class="play-chrome">${header()}<p class="journey">${game.streak} 問連続正解</p></div>
     <main class="play-layout" tabindex="-1">
@@ -148,6 +153,7 @@ function renderQuestion() {
         <div class="stage-image" aria-hidden="true"></div>
         <div class="stage-head"><h1 id="mode">ことば</h1></div>
         ${ripples()}
+        <div class="stage-cue" id="stage-cue" aria-hidden="true" hidden></div>
         <div class="listen-actions">
           <button class="listen" id="play" type="button"><span class="triangle" aria-hidden="true"></span><span id="play-label">三つの単語を聴く</span></button>
           <p class="remaining" id="remaining">あと${maxPlays}回</p>
@@ -175,7 +181,7 @@ function renderQuestion() {
 }
 
 function choose(id: string) {
-  if (!game.canAnswer) return
+  if (judging || !game.canAnswer) return
   selected = id
   for (const choice of app.querySelectorAll<HTMLButtonElement>('[data-choice]')) {
     choice.setAttribute('aria-pressed', String(choice.dataset.choice === id))
@@ -184,11 +190,19 @@ function choose(id: string) {
 }
 
 function updateQuestion(status: string, sounding = false, count?: number) {
-  find('.listening').classList.toggle('sounding', sounding)
+  const stage = find('.listening')
+  stage.classList.toggle('sounding', sounding)
+  stage.classList.toggle('counting', count !== undefined)
+  const cue = find('#stage-cue')
+  cue.hidden = count === undefined
+  if (count !== undefined) {
+    cue.innerHTML = `<div class="count-mark"><span>${count}</span></div>`
+  } else {
+    cue.replaceChildren()
+  }
   const playButton = find<HTMLButtonElement>('#play')
   playButton.disabled = !game.canPlay
-  playButton.classList.toggle('counting', count !== undefined)
-  find('#play-label').textContent = count !== undefined ? String(count) : sounding ? '再生中' : game.playing ? '読み込み中…' :
+  find('#play-label').textContent = count !== undefined ? 'まもなく再生' : sounding ? '再生中' : game.playing ? '読み込み中…' :
     game.plays === maxPlays ? '再生終了' : game.plays ? 'もう一度聴く' : '三つの単語を聴く'
   find('#remaining').textContent = `あと${maxPlays - game.plays}回`
   find<HTMLButtonElement>('#confirm').disabled = !game.canAnswer || !selected
@@ -220,7 +234,7 @@ function countdown(signal: AbortSignal): Promise<void> {
 }
 
 async function playQuestion() {
-  if (!game.begin()) return
+  if (judging || !game.begin()) return
   const current = scene
   const activeGame = game
   const files = activeGame.question!.tracks.map(fileFor)
@@ -265,15 +279,36 @@ async function playQuestion() {
   }
 }
 
-function advance() {
-  if (!game.answer(selected)) return
+async function advance() {
+  const question = game.question
+  if (judging || !question || !game.answer(selected)) return
+  judging = true
+  const current = scene
+  const correct = selected === question.fake.id
+  const verdict = correct ? '正解' : '不正解'
+  const mark = correct
+    ? '<path pathLength="1" d="M69 21C52 8 26 15 17 36c-9 21 3 44 24 48 22 5 46-11 46-34 0-14-6-25-14-30"/>'
+    : '<path pathLength="1" d="M24 22q18 16 53 57"/><path pathLength="1" d="M78 21Q53 45 22 77"/>'
   audio.stop()
+  for (const button of app.querySelectorAll<HTMLButtonElement>('.choice, #play, #confirm')) {
+    button.disabled = true
+    if (button.dataset.choice === question.fake.id) button.dataset.verdict = 'correct'
+    else if (button.dataset.choice === selected) button.dataset.verdict = 'wrong'
+  }
+  find('.listening').classList.add('judging')
+  const cue = find('#stage-cue')
+  cue.hidden = false
+  cue.innerHTML = `<div class="answer-mark ${correct ? 'is-correct' : 'is-wrong'}"><svg viewBox="0 0 100 100">${mark}</svg><span>${verdict}</span></div>`
+  find('#question-status').textContent = correct ? '正解！' : `不正解。正解は「${question.fake.label}」です。`
+  void audio.play([correct ? 'answer-correct' : 'answer-wrong'], 'effects').catch(() => {})
+  await new Promise<void>(resolve => window.setTimeout(resolve, correct ? 1050 : 1450))
+  if (scene !== current) return
   if (!game.question) return renderResult()
   renderQuestion()
 }
 
 document.addEventListener('keydown', event => {
-  if (screen !== 'game' || event.altKey || event.ctrlKey || event.metaKey || event.repeat ||
+  if (screen !== 'game' || judging || event.altKey || event.ctrlKey || event.metaKey || event.repeat ||
       (event.target as HTMLElement).matches('input, textarea, select')) return
   const index = ['1', '2', '3', '4'].indexOf(event.key)
   if (index < 0 || !game.canAnswer) return
@@ -291,13 +326,14 @@ function renderResult() {
   screen = 'result'
   const current = ++scene
   const streak = game.streak
+  const title = titleFor(streak)
   app.innerHTML = `<div class="result-shell">${header()}
     <main tabindex="-1">
       <section class="result-top" aria-labelledby="result-title">
         <div class="result-art" aria-hidden="true"></div>
         <div class="result-copy">
           <p class="chapter-tag"><span></span> 試練の結果</p>
-          <h1 id="result-title">挑戦終了</h1>
+          <h1 id="result-title">${title}</h1>
           <p class="score" aria-label="${streak}問連続正解"><strong>${streak}</strong><span>問連続正解</span></p>
           <div class="result-actions"><button class="primary" id="retry">もう一度挑む ${arrow}</button><a class="outline" id="download" download="shotoku-challenge.png" aria-disabled="true" tabindex="-1">結果画像を保存</a><button class="outline" id="share" hidden>画像を共有</button></div>
           <p class="status" id="image-status" role="status">結果画像を準備しています。</p>
