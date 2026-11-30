@@ -2,85 +2,87 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import catalog from '../src/catalog.json' with { type: 'json' }
-import { Game, generateGame, modes, score } from '../src/game.ts'
+import audioRejections from '../src/audio-rejections.json' with { type: 'json' }
+import { Game, generateQuestion, maxPlays, playableVariants } from '../src/game.ts'
 
-test('20,000 draws preserve the heard, hidden and fake items and distribute the fake across all positions', () => {
+test('20,000 draws produce three distinct playable voices and four choices with one unheard word', () => {
   const positions = [0, 0, 0, 0]
   let state = 0x654321
   const random = () => ((state = (Math.imul(state, 1664525) + 1013904223) >>> 0) / 2 ** 32)
-  for (let play = 0; play < 20_000; play++) {
-    const questions = generateGame(random)
-    assert.deepEqual(questions.map(question => question.mode), modes.flatMap(mode => [mode, mode, mode]))
-    const used = new Set()
-    for (const { fake, tracks, choices } of questions) {
-      assert.equal(new Set(tracks.map(track => track.entry.id)).size, 4)
-      assert.equal(new Set(tracks.map(track => track.variant)).size, 4)
-      assert.ok(tracks.every(({entry, variant}) => variant >= 0 && variant < entry.variants))
-      assert.equal(new Set(choices.map(choice => choice.id)).size, 4)
-      const ids = tracks.map(track => track.entry.id)
-      assert.ok(!ids.includes(fake.id))
-      assert.deepEqual(choices.filter(choice => !ids.includes(choice.id)), [fake])
-      const position = choices.findIndex(choice => choice.id === fake.id)
-      positions[position]++
-      for (const id of [...ids, fake.id]) {
-        assert.ok(!used.has(id))
-        used.add(id)
-      }
+  let previous
+  for (let draw = 0; draw < 20_000; draw++) {
+    const question = generateQuestion(random, previous)
+    const { fake, tracks, choices } = question
+    assert.equal(tracks.length, 3)
+    assert.equal(new Set(tracks.map(track => track.entry.id)).size, 3)
+    assert.equal(new Set(tracks.map(track => track.variant)).size, 3)
+    for (const { entry, variant } of tracks) {
+      assert.ok(playableVariants(entry).includes(variant))
+      assert.ok(!Object.hasOwn(audioRejections.rejected, `${entry.id}-${variant}`))
     }
+    assert.equal(choices.length, 4)
+    assert.equal(new Set(choices.map(choice => choice.id)).size, 4)
+    assert.ok(choices.every(choice => choice.id.startsWith('words-') && playableVariants(choice).length > 0))
+    assert.deepEqual(choices.filter(choice => !tracks.some(track => track.entry.id === choice.id)), [fake])
+    assert.ok(choices.every(choice => !previous?.choices.some(entry => entry.id === choice.id)))
+    positions[choices.indexOf(fake)]++
+    previous = question
   }
-  assert.ok(positions.every(value => Math.abs(value / 180_000 - .25) < .005))
+  assert.ok(positions.every(value => Math.abs(value / 20_000 - .25) < .015))
 })
 
-test('playback and confirmation transitions, retries and all possible scores', () => {
-  for (let points = 0; points <= 9; points++) {
-    const game = new Game()
-    assert.equal(game.answer(game.question.fake.id), false)
-    assert.equal(game.begin(), true)
-    assert.equal(game.begin(), false)
-    assert.equal(game.answer(game.question.fake.id), false)
-    game.end(false)
-    assert.equal(game.plays, 0)
+test('three completed plays per question, continued streak beyond the catalog, and immediate loss', () => {
+  const game = new Game()
+  assert.equal(game.streak, 0)
+  assert.equal(game.answer(game.question.fake.id), false)
+  assert.equal(game.begin(), true)
+  assert.equal(game.begin(), false)
+  assert.equal(game.canAnswer, false)
+  game.end(false)
+  assert.equal(game.plays, 0)
+  assert.equal(maxPlays, 3)
+  for (let i = 0; i < maxPlays; i++) {
     assert.equal(game.begin(), true)
     game.end(true)
-    assert.equal(game.begin(), true)
-    assert.equal(game.canAnswer, false)
-    game.end(true)
-    assert.equal(game.begin(), false)
-    assert.equal(game.answer('invalid'), false)
-    for (let i = 0; i < 9; i++) {
-      const question = game.question
-      const choice = i < points ? question.fake : question.choices.find(item => item.id !== question.fake.id)
-      assert.equal(game.answer(choice.id), true)
-      assert.equal(game.answers[i].choice.id, choice.id)
-      assert.equal(game.plays, 0)
-      assert.equal(game.answer(question.fake.id), false)
-      if (i < 8) {
-        game.begin()
-        game.end(true)
-      }
-    }
-    const result = score(game.answers)
-    assert.equal(result.points, points)
-    assert.equal(result.percent, Math.round(points/9*100))
-    assert.deepEqual(Object.values(result.counts), [0, 3, 6].map(start => Math.min(3, Math.max(0, points-start))))
   }
+  assert.equal(game.begin(), false)
+  assert.equal(game.answer('invalid'), false)
+
+  for (let i = 0; i < 101; i++) {
+    if (i > 0) {
+      assert.equal(game.begin(), true)
+      game.end(true)
+    }
+    const question = game.question
+    assert.equal(game.answer(question.fake.id), true)
+    assert.equal(game.streak, i + 1)
+    assert.equal(game.plays, 0)
+    assert.notEqual(game.question, question)
+  }
+  assert.equal(game.begin(), true)
+  game.end(true)
+  const incorrect = game.question.tracks[0].entry.id
+  assert.equal(game.answer(incorrect), true)
+  assert.equal(game.question, undefined)
+  assert.equal(game.streak, 101)
+  assert.equal(game.answers.length, 102)
+  assert.equal(game.begin(), false)
+  assert.equal(game.answer(incorrect), false)
   const retry = new Game()
-  assert.equal(retry.answers.length, 0)
-  assert.equal(retry.plays, 0)
+  assert.equal(retry.streak, 0)
   assert.equal(retry.canAnswer, false)
 })
 
-test('all content has the expected files, unique labels and sufficient variants', () => {
-  for (const mode of modes) {
-    const group = catalog[mode]
-    assert.ok(group.length >= (mode === 'music' ? 30 : 95))
-    assert.equal(new Set(group.map(entry => entry.label)).size, group.length)
-    if (mode !== 'music') assert.equal(new Set(group.map(entry => entry.reading)).size, group.length)
-    for (const entry of group) {
-      assert.equal(entry.variants, mode === 'music' ? 4 : 6)
-      for (let i = 0; i < entry.variants; i++) {
-        assert.ok(existsSync(new URL(`../public/audio/${entry.id}-${i}.mp3`, import.meta.url)), `${entry.id}-${i}`)
-      }
+test('word catalog has unique choices, existing files, and enough playable voices', () => {
+  const words = catalog.words
+  assert.ok(words.length >= 95)
+  assert.equal(new Set(words.map(entry => entry.label)).size, words.length)
+  assert.equal(new Set(words.map(entry => entry.reading)).size, words.length)
+  assert.ok(words.filter(entry => playableVariants(entry).length >= 3).length >= 7)
+  for (const entry of words) {
+    assert.equal(entry.variants, 6)
+    for (let i = 0; i < entry.variants; i++) {
+      assert.ok(existsSync(new URL(`../public/audio/${entry.id}-${i}.mp3`, import.meta.url)), `${entry.id}-${i}`)
     }
   }
 })

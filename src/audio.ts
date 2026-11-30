@@ -98,6 +98,10 @@ export class AudioEngine {
     if (this.context) for (const name of names) void this.load(name).catch(() => {})
   }
 
+  async prepare(names: string[]) {
+    await Promise.all(names.map(name => this.load(name)))
+  }
+
   stop(channel?: Channel) {
     if (!channel) {
       for (const name of this.buses.keys()) this.stop(name)

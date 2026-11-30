@@ -1,6 +1,6 @@
 import './style.css'
 import { AudioEngine, asset, fileFor } from './audio'
-import { Game, modes, maxPlays, modeInfo, score, total, type Track } from './game'
+import { Game, maxPlays, trackCount } from './game'
 import { resultImage } from './result-image'
 import subtitles from './intro.json'
 
@@ -59,13 +59,13 @@ function landing(ready: boolean, message = '') {
     <main class="cover-copy" tabindex="-1">
       <p class="chapter-tag"><span></span> 飛鳥の聴き分け遊び</p>
       <h1><span>聖徳太子</span><small>ゲーム</small></h1>
-      <p class="cover-description">四つの音を聴き、<br>鳴らなかった一つを見破る。</p>
+      <p class="cover-description">三つの単語を同時に聴き、<br>鳴らなかった一つを四択から選ぶ。</p>
       <div class="cover-actions">
         <button class="primary" id="launch">${ready ? '試練を始める' : '音を出してはじめる'} ${arrow}</button>
         ${ready ? '' : '<button class="quiet" id="skip">オープニングを飛ばす</button>'}
       </div>
       ${message ? `<p class="cover-note" role="status">${message}</p>` : ''}
-      <p class="cover-meta">単語・人物名・音楽 <span></span> 全9問</p>
+      <p class="cover-meta">再生は各問3回まで <span></span> 不正解で終了</p>
     </main>
   </div>`
   if (ready) focusMain()
@@ -124,51 +124,39 @@ function startGame() {
   audio.stop()
   reviewButton = undefined
   game = new Game()
-  void audio.unlock().then(() => preload(0)).catch(() => {})
+  void audio.unlock().then(preload).catch(() => {})
   renderQuestion()
 }
 
-function preload(index: number) {
-  const question = game.questions[index]
+function preload() {
+  const question = game.question
   if (question) audio.preload(question.tracks.map(fileFor))
 }
 
 function ripples() {
-  return `<div class="ripples" aria-hidden="true">${numerals.map((n, i) =>
+  return `<div class="ripples" aria-hidden="true">${numerals.slice(0, trackCount).map((n, i) =>
     `<div class="ripple ripple-${i}"><i></i><i></i><i></i><b></b><span>${n}</span></div>`).join('')}</div>`
 }
 
-function journey() {
-  return `<nav class="journey" aria-label="出題の進行">${modes.map((mode, chapter) => {
-    const current = game.question.mode === mode
-    const marks = Array.from({length: 3}, (_, i) => {
-      const index = chapter * 3 + i
-      return `<i class="${index < game.answers.length ? 'done' : index === game.answers.length ? 'current' : ''}"></i>`
-    }).join('')
-    return `<div class="journey-part ${current ? 'current' : ''}" ${current ? 'aria-current="step"' : ''}><span>${modeInfo[mode].name}</span><div aria-hidden="true">${marks}</div></div>`
-  }).join('')}</nav>`
-}
-
-function renderQuestion(transition = false) {
+function renderQuestion() {
   screen = 'game'
   selected = ''
-  const question = game.question
-  const info = modeInfo[question.mode]
-  app.innerHTML = `<div class="play-shell"><div class="play-chrome">${header()}${journey()}</div>
-    <main class="play-layout ${transition ? 'chapter-change' : ''}" data-mode="${question.mode}" tabindex="-1">
+  const question = game.question!
+  app.innerHTML = `<div class="play-shell"><div class="play-chrome">${header()}<p class="journey">${game.streak} 問連続正解</p></div>
+    <main class="play-layout" tabindex="-1">
       <section class="listening" aria-labelledby="mode">
         <div class="stage-image" aria-hidden="true"></div>
-        <div class="stage-head"><p>第${info.numeral}の試練</p><h1 id="mode">${info.label}</h1></div>
+        <div class="stage-head"><h1 id="mode">ことば</h1></div>
         ${ripples()}
         <div class="listen-actions">
-          <button class="listen" id="play" type="button"><span class="triangle" aria-hidden="true"></span><span id="play-label">四つの音を聴く</span></button>
-          <p class="remaining" id="remaining">あと2回</p>
+          <button class="listen" id="play" type="button"><span class="triangle" aria-hidden="true"></span><span id="play-label">三つの単語を聴く</span></button>
+          <p class="remaining" id="remaining">あと${maxPlays}回</p>
         </div>
       </section>
       <section class="sheet" aria-labelledby="question">
         <div class="sheet-inner">
-          <div class="question-count"><span>第 ${game.answers.length+1} 問</span><span>/ ${total}</span></div>
-          <h2 id="question">鳴らなかった音は？</h2>
+          <div class="question-count"><span>第 ${game.streak + 1} 問</span></div>
+          <h2 id="question">鳴らなかった単語は？</h2>
           <div class="choices" role="group" aria-label="選択肢">
             ${question.choices.map(({label, id}, i) => `<button class="choice" type="button" data-choice="${id}" aria-pressed="false" disabled><span aria-hidden="true">${numerals[i]}</span><strong>${escapeText(label)}</strong><i aria-hidden="true"></i></button>`).join('')}
           </div>
@@ -183,7 +171,7 @@ function renderQuestion(transition = false) {
     choice.addEventListener('click', () => choose(choice.dataset.choice!))
   }
   find('#confirm').addEventListener('click', advance)
-  preload(game.answers.length)
+  preload()
 }
 
 function choose(id: string) {
@@ -195,36 +183,77 @@ function choose(id: string) {
   find<HTMLButtonElement>('#confirm').disabled = false
 }
 
-function updateQuestion(status: string, sounding = false) {
+function updateQuestion(status: string, sounding = false, count?: number) {
   find('.listening').classList.toggle('sounding', sounding)
-  find<HTMLButtonElement>('#play').disabled = !game.canPlay
-  find('#play-label').textContent = sounding ? '再生中' : game.playing ? '読み込み中…' :
-    game.plays === maxPlays ? '再生終了' : game.plays ? 'もう一度聴く' : '四つの音を聴く'
+  const playButton = find<HTMLButtonElement>('#play')
+  playButton.disabled = !game.canPlay
+  playButton.classList.toggle('counting', count !== undefined)
+  find('#play-label').textContent = count !== undefined ? String(count) : sounding ? '再生中' : game.playing ? '読み込み中…' :
+    game.plays === maxPlays ? '再生終了' : game.plays ? 'もう一度聴く' : '三つの単語を聴く'
   find('#remaining').textContent = `あと${maxPlays - game.plays}回`
   find<HTMLButtonElement>('#confirm').disabled = !game.canAnswer || !selected
   for (const button of app.querySelectorAll<HTMLButtonElement>('[data-choice]')) button.disabled = !game.canAnswer
   find('#question-status').textContent = status
 }
 
+function countdown(signal: AbortSignal): Promise<void> {
+  return new Promise((resolve, reject) => {
+    let count = 3
+    let timer: number
+    const cancel = () => {
+      clearTimeout(timer)
+      reject(signal.reason)
+    }
+    const tick = () => {
+      if (!count) {
+        signal.removeEventListener('abort', cancel)
+        resolve()
+        return
+      }
+      updateQuestion(`${count}秒後に再生します。`, false, count)
+      count--
+      timer = window.setTimeout(tick, 1000)
+    }
+    signal.addEventListener('abort', cancel, { once: true })
+    tick()
+  })
+}
+
 async function playQuestion() {
   if (!game.begin()) return
   const current = scene
-  const question = game.question
+  const activeGame = game
+  const files = activeGame.question!.tracks.map(fileFor)
+  const controller = new AbortController()
+  const interruptPage = () => controller.abort()
+  const interrupt = () => {
+    if (document.hidden) interruptPage()
+  }
+  document.addEventListener('visibilitychange', interrupt)
+  window.addEventListener('pagehide', interruptPage)
+
   updateQuestion('音を準備しています。')
   audio.stop('effects')
   audio.stop('music')
   let status = '音が止まりました。もう一度お試しください。'
   try {
+    interrupt()
     await audio.unlock()
-    const completed = await audio.play(question.tracks.map(fileFor), 'question', () => {
-      updateQuestion('四つの音が同時に鳴っています。', true)
-      preload(game.answers.length + 1)
+    await audio.prepare(files)
+    controller.signal.throwIfAborted()
+    await countdown(controller.signal)
+    controller.signal.throwIfAborted()
+    const completed = await audio.play(files, 'question', () => {
+      updateQuestion('三つの単語が同時に鳴っています。', true)
     })
-    game.end(completed)
-    if (completed) status = '鳴らなかった項目を一つ選んでください。'
+    activeGame.end(completed)
+    if (completed) status = '鳴らなかった単語を一つ選んでください。'
   } catch {
-    game.end(false)
-    status = '音を再生できませんでした。もう一度お試しください。'
+    activeGame.end(false)
+    if (!controller.signal.aborted) status = '音を再生できませんでした。もう一度お試しください。'
+  } finally {
+    document.removeEventListener('visibilitychange', interrupt)
+    window.removeEventListener('pagehide', interruptPage)
   }
   if (current === scene) {
     updateQuestion(status)
@@ -237,13 +266,10 @@ async function playQuestion() {
 }
 
 function advance() {
-  const mode = game.question.mode
   if (!game.answer(selected)) return
   audio.stop()
   if (!game.question) return renderResult()
-  const transition = game.question.mode !== mode
-  renderQuestion(transition)
-  if (transition) void audio.play(['turn'], 'effects').catch(() => {})
+  renderQuestion()
 }
 
 document.addEventListener('keydown', event => {
@@ -264,18 +290,15 @@ function listenButton(label: string, files: string[], extra = '') {
 function renderResult() {
   screen = 'result'
   const current = ++scene
-  const result = score(game.answers)
+  const streak = game.streak
   app.innerHTML = `<div class="result-shell">${header()}
     <main tabindex="-1">
       <section class="result-top" aria-labelledby="result-title">
         <div class="result-art" aria-hidden="true"></div>
         <div class="result-copy">
           <p class="chapter-tag"><span></span> 試練の結果</p>
-          <h1 id="result-title">${result.title}</h1>
-          <p class="score" aria-label="${total}問中${result.points}問正解"><strong>${result.points}</strong><span>/ ${total} 問正解</span></p>
-          <p class="percent">正答率 ${result.percent}%</p>
-          <dl class="mode-scores">${modes.map(mode => `<div><dt>${modeInfo[mode].name}</dt><dd><b>${result.counts[mode]}</b> / 3</dd></div>`).join('')}</dl>
-          <p class="result-note">${result.trend}<br>${result.comment}</p>
+          <h1 id="result-title">挑戦終了</h1>
+          <p class="score" aria-label="${streak}問連続正解"><strong>${streak}</strong><span>問連続正解</span></p>
           <div class="result-actions"><button class="primary" id="retry">もう一度挑む ${arrow}</button><a class="outline" id="download" download="shotoku-challenge.png" aria-disabled="true" tabindex="-1">結果画像を保存</a><button class="outline" id="share" hidden>画像を共有</button></div>
           <p class="status" id="image-status" role="status">結果画像を準備しています。</p>
         </div>
@@ -286,11 +309,11 @@ function renderResult() {
         ${game.answers.map(({ question, choice }, index) => {
           const correct = choice.id === question.fake.id
           return `<details name="answers">
-            <summary><span class="review-number">${String(index+1).padStart(2, '0')}</span><span>${modeInfo[question.mode].name}</span><strong>${escapeText(question.fake.label)}</strong><span class="verdict ${correct ? 'correct' : ''}">${correct ? '○ 正解' : '× 不正解'}</span></summary>
+            <summary><span class="review-number">${String(index+1).padStart(2, '0')}</span><strong>${escapeText(question.fake.label)}</strong><span class="verdict ${correct ? 'correct' : ''}">${correct ? '○ 正解' : '× 不正解'}</span></summary>
             <div class="review-content">
               <dl><div><dt>あなたの回答</dt><dd>${escapeText(choice.label)}</dd></div><div><dt>鳴らなかった音</dt><dd>${escapeText(question.fake.label)}</dd></div></dl>
-              ${listenButton('四つの音を同時に聴く', question.tracks.map(fileFor), 'mix')}
-              <ul class="individuals">${question.tracks.map((track: Track) => `<li>${listenButton(track.entry.label, [fileFor(track)])}</li>`).join('')}</ul>
+              ${listenButton('三つの単語を同時に聴く', question.tracks.map(fileFor), 'mix')}
+              <ul class="individuals">${question.tracks.map((track) => `<li>${listenButton(track.entry.label, [fileFor(track)])}</li>`).join('')}</ul>
             </div></details>`
         }).join('')}
       </section>
@@ -305,12 +328,12 @@ function renderResult() {
   for (const button of app.querySelectorAll<HTMLButtonElement>('[data-audio]')) {
     button.addEventListener('click', () => void playReview(button))
   }
-  void prepareImage(current, result)
+  void prepareImage(current, streak)
 }
 
-async function prepareImage(current: number, result: ReturnType<typeof score>) {
+async function prepareImage(current: number, streak: number) {
   try {
-    const blob = await resultImage(result)
+    const blob = await resultImage(streak)
     if (scene !== current) return
     imageURL = URL.createObjectURL(blob)
     const link = find<HTMLAnchorElement>('#download')

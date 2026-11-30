@@ -27,9 +27,14 @@ test('narrated opening reaches the title and can also be skipped while playing',
   await expect(page.getByRole('heading', { name: 'ことば' })).toBeVisible()
 })
 
-test('nine rounds, synchronized audio, review, 1200px PNG download and retry', async ({ page }, info) => {
+test('countdown, three synchronized words, streak ends on a miss, review, PNG and retry', async ({ page }, info) => {
   const errors: string[] = []
   const foreign: string[] = []
+  const requested: string[] = []
+  page.on('request', request => {
+    const match = request.url().match(/(words-\d+)-\d+\.mp3$/)
+    if (match) requested.push(match[1])
+  })
   page.on('pageerror', error => errors.push(error.message))
   page.on('request', request => { if (!request.url().startsWith('http://127.0.0.1:4173/')) foreign.push(request.url()) })
   await page.addInitScript(() => {
@@ -43,9 +48,9 @@ test('nine rounds, synchronized audio, review, 1200px PNG download and retry', a
   })
   const chosen: string[] = []
   await startWithoutIntro(page)
-  for (let i = 0; i < 9; i++) {
+  for (let i = 0; i < 2; i++) {
     await expect(page.locator('.question-count')).toContainText(`第 ${i+1} 問`)
-    await expect(page.locator('.journey [aria-current="step"]')).toHaveText(['単語', '人物名', '音楽'][Math.floor(i/3)])
+    await expect(page.locator('.journey')).toHaveText(`${i} 問連続正解`)
     await expect(options(page)).toHaveCount(4)
     await expect(options(page).first()).toBeDisabled()
     await expect(confirm(page)).toBeDisabled()
@@ -53,34 +58,44 @@ test('nine rounds, synchronized audio, review, 1200px PNG download and retry', a
     await play(page).click()
     await expect(play(page)).toBeDisabled()
     await expect(confirm(page)).toBeDisabled()
+    await expect(play(page)).toHaveText('3')
+    await expect(play(page)).toHaveText('2')
+    await expect(play(page)).toHaveText('1')
+    expect(await page.evaluate(() => Reflect.get(window, 'audioStarts').length)).toBe(timeCount)
     await expect(options(page).first()).toBeEnabled()
     const times = await page.evaluate(() => Reflect.get(window, 'audioStarts') as number[])
-    expect(times.length - timeCount).toBeGreaterThanOrEqual(4)
-    expect(new Set(times.slice(-4)).size).toBe(1)
+    expect(times.length - timeCount).toBe(3)
+    expect(new Set(times.slice(-3)).size).toBe(1)
     if (i === 0) {
-      expect(times.slice(timeCount)).toHaveLength(4)
       await page.keyboard.press('2')
       await expect(options(page).nth(1)).toHaveAttribute('aria-pressed', 'true')
-      await play(page).click()
-      await expect(confirm(page)).toBeDisabled()
-      await expect(confirm(page)).toBeEnabled()
+      for (let replay = 0; replay < 2; replay++) {
+        await play(page).click()
+        await expect(confirm(page)).toBeDisabled()
+        await expect(play(page)).toHaveText('3')
+        await expect(confirm(page)).toBeEnabled()
+      }
       await expect(play(page)).toHaveText('再生終了')
       await expect(play(page)).toBeDisabled()
       await expect(page.locator('#remaining')).toHaveText('あと0回')
     }
-    await options(page).first().click()
-    chosen.push(await options(page).first().locator('strong').innerText())
+    const ids = await options(page).evaluateAll(buttons => buttons.map(button => (button as HTMLElement).dataset.choice!))
+    const answer = ids.findIndex(id => requested.includes(id) === (i === 1))
+    expect(answer).toBeGreaterThanOrEqual(0)
+    await options(page).nth(answer).click()
+    chosen.push(await options(page).nth(answer).locator('strong').innerText())
     await confirm(page).click()
   }
   await expect(page.getByRole('heading', { name: '答え合わせ' })).toBeVisible()
   const review = page.locator('details')
-  await expect(review).toHaveCount(9)
+  await expect(review).toHaveCount(2)
+  await expect(page.locator('.score')).toHaveAttribute('aria-label', '1問連続正解')
   for (const [i, choice] of chosen.entries()) {
     const detail = review.nth(i)
     await detail.locator('summary').click()
     await expect(detail.locator('dd').first()).toHaveText(choice)
-    await expect(detail.locator('.individuals button')).toHaveCount(4)
-    if ([0, 3, 6].includes(i)) {
+    await expect(detail.locator('.individuals button')).toHaveCount(3)
+    if (i === 0) {
       const mix = detail.locator('.mix')
       await mix.click()
       await expect(mix).toHaveAttribute('aria-pressed', 'true')
@@ -104,25 +119,25 @@ test('nine rounds, synchronized audio, review, 1200px PNG download and retry', a
   expect(buffer.readUInt32BE(20)).toBe(1200)
   await page.getByRole('button', { name: 'もう一度挑む' }).click()
   await expect(page.locator('.question-count')).toContainText('第 1 問')
-  await expect(page.locator('#remaining')).toHaveText('あと2回')
+  await expect(page.locator('#remaining')).toHaveText('あと3回')
   await expect(options(page).first()).toBeDisabled()
   expect(await page.evaluate(() => [localStorage.length, sessionStorage.length, document.cookie])).toEqual([0, 0, ''])
   expect(errors).toEqual([])
   expect(foreign).toEqual([])
 })
 
-test('failed audio requests leave both attempts available and can be retried', async ({ page }) => {
+test('failed audio requests leave all three attempts available and can be retried', async ({ page }) => {
   let fail = true
   await page.route('**/audio/words-*.mp3', route => fail ? route.fulfill({ status: 503 }) : route.continue())
   await startWithoutIntro(page)
   await play(page).click()
   await expect(page.locator('#question-status')).toContainText('再生できませんでした')
-  await expect(page.locator('#remaining')).toHaveText('あと2回')
+  await expect(page.locator('#remaining')).toHaveText('あと3回')
   await expect(options(page).first()).toBeDisabled()
   fail = false
   await play(page).click()
   await expect(options(page).first()).toBeEnabled()
-  await expect(page.locator('#remaining')).toHaveText('あと1回')
+  await expect(page.locator('#remaining')).toHaveText('あと2回')
 
   // Dispatch a visibility change as soon as the running mix reaches the listening stage.
   await page.evaluate(() => {
@@ -138,7 +153,7 @@ test('failed audio requests leave both attempts available and can be retried', a
   })
   await play(page).click()
   await expect(page.locator('#question-status')).toContainText('音が止まりました')
-  await expect(page.locator('#remaining')).toHaveText('あと1回')
+  await expect(page.locator('#remaining')).toHaveText('あと2回')
   await expect(options(page).first()).toBeEnabled()
 })
 
