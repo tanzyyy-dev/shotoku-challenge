@@ -1455,6 +1455,36 @@
       "basis": "word_waveform_hold",
       "observed": "時計"
     },
+    "words-052-0": {
+      "reason": "冒頭のノイズの報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "消しゴム"
+    },
+    "words-052-1": {
+      "reason": "冒頭のノイズの報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "消しゴム"
+    },
+    "words-052-2": {
+      "reason": "冒頭のノイズの報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "消しゴム"
+    },
+    "words-052-3": {
+      "reason": "冒頭のノイズの報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "消しゴム"
+    },
+    "words-052-4": {
+      "reason": "冒頭のノイズの報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "消しゴム"
+    },
+    "words-052-5": {
+      "reason": "冒頭のノイズの報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "消しゴム"
+    },
     "words-054-0": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「大勢」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
@@ -1680,15 +1710,35 @@
       "basis": "whisper_mismatch",
       "observed": "金じゃ"
     },
+    "words-097-0": {
+      "reason": "発音不正の報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "えき"
+    },
     "words-097-1": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「あかん」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "あかん"
     },
+    "words-097-2": {
+      "reason": "発音不正の報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "えき"
+    },
     "words-097-3": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「エキキ」。人の確認まで出題から隔離。",
       "basis": "whisper_mismatch",
       "observed": "エキキ"
+    },
+    "words-097-4": {
+      "reason": "発音不正の報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "えき"
+    },
+    "words-097-5": {
+      "reason": "発音不正の報告。指摘のあった声番号を特定できないため、素材の全バリエーションを出題から隔離。",
+      "basis": "reported_word_hold",
+      "observed": "駅"
     },
     "words-099-1": {
       "reason": "自動文字起こしが想定読みと不一致（通常確認対象）。結果「10センチ」。人の確認まで出題から隔離。",
