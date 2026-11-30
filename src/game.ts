@@ -30,36 +30,43 @@ export function playableVariants(entry: Entry): number[] {
     .filter(variant => !Object.hasOwn(audioRejections.rejected, `${entry.id}-${variant}`))
 }
 
-function assignVariants(entries: readonly Entry[], random: () => number): number[] {
-  const available = entries.map(entry => shuffle(playableVariants(entry), random))
-  const assigned: number[] = []
-  const used = new Set<number>()
-  const assign = (index: number): boolean => {
-    if (index === available.length) return true
-    for (const variant of available[index]) {
-      if (used.has(variant)) continue
-      used.add(variant)
-      assigned[index] = variant
-      if (assign(index + 1)) return true
-      used.delete(variant)
+function selectTracks(pool: readonly Entry[], random: () => number): Track[] {
+  const assigned = new Map<number, Entry>()
+  const assign = (entry: Entry, seen: Set<number>): boolean => {
+    for (const variant of shuffle(playableVariants(entry), random)) {
+      if (seen.has(variant)) continue
+      seen.add(variant)
+      const owner = assigned.get(variant)
+      if (!owner || assign(owner, seen)) {
+        assigned.set(variant, entry)
+        return true
+      }
     }
     return false
   }
 
-  if (assign(0)) return assigned
-  return available.map(variants => variants[Math.floor(random() * variants.length)])
+  for (const entry of shuffle(pool, random)) {
+    assign(entry, new Set())
+    if (assigned.size === 4) break
+  }
+  if (assigned.size < 4) throw new Error('Not enough distinct playable voices for four tracks')
+  return [...assigned].map(([variant, entry]) => ({ entry, variant }))
 }
 
 export function generateGame(random = Math.random): Question[] {
   return modes.flatMap(mode => {
     const pool = shuffle<Entry>(catalog[mode].filter(entry => playableVariants(entry).length > 0), random)
     if (pool.length < 15) throw new Error(`Not enough playable ${mode} entries for three questions`)
-    return Array.from({ length: 3 }, (_, index) => {
-      const [fake, ...heard] = pool.slice(index * 5, index * 5 + 5)
-      const variants = assignVariants(heard, random)
+    return Array.from({ length: 3 }, () => {
+      const tracks = selectTracks(pool, random)
+      const heard = tracks.map(track => track.entry)
+      const heardIds = new Set(heard.map(entry => entry.id))
+      const fakeCandidates = pool.filter(entry => !heardIds.has(entry.id))
+      const fake = fakeCandidates[Math.floor(random() * fakeCandidates.length)]
+      for (const entry of [...heard, fake]) pool.splice(pool.findIndex(item => item.id === entry.id), 1)
       return {
         mode, fake,
-        tracks: heard.map((entry, i) => ({ entry, variant: variants[i] })),
+        tracks,
         choices: shuffle([...heard.slice(0, 3), fake], random),
       }
     })
