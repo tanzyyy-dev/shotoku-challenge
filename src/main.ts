@@ -2,6 +2,7 @@ import './style.css'
 import { AudioEngine, asset, fileFor } from './audio'
 import { Game, maxReplays, musicFromQuestion, titleFor, titleTiers } from './game'
 import catalog from './catalog.json'
+import { escapeText, renderChoiceLabel } from './choice-label'
 import { resultImage } from './result-image'
 import subtitles from './intro.json'
 
@@ -79,10 +80,6 @@ window.addEventListener('pagehide', () => {
   if (screen === 'game') stopBackgroundMusic()
 })
 window.addEventListener('pageshow', startBackgroundMusic)
-
-function escapeText(value: string) {
-  return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
-}
 
 function find<T extends HTMLElement = HTMLElement>(selector: string) {
   return app.querySelector<T>(selector)!
@@ -227,7 +224,7 @@ function renderQuestion() {
           <div class="question-count"><span>第 ${game.streak + 1} 問</span></div>
           <h2 id="question">${checkpoint ? '鳴った単語は？' : '鳴らなかった単語は？'}</h2>
           <div class="choices" role="group" aria-label="選択肢">
-            ${question.choices.map(({label, id}, i) => `<button class="choice" type="button" data-choice="${id}" aria-pressed="false" disabled><span aria-hidden="true">${numerals[i]}</span><strong>${escapeText(label)}</strong><i aria-hidden="true"></i></button>`).join('')}
+            ${question.choices.map(({label, reading, id}, i) => `<button class="choice" type="button" data-choice="${id}" aria-pressed="false" disabled><span aria-hidden="true">${numerals[i]}</span><strong>${renderChoiceLabel(label, reading)}</strong><i aria-hidden="true"></i></button>`).join('')}
           </div>
           <p class="status" id="question-status" role="status">${checkpoint ? '四択のうち、鳴るのは一つだけ。' : '音を聴き終えると選べます。'}</p>
           <button class="primary confirm" type="button" id="confirm" disabled>回答を確定 ${arrow}</button>

@@ -4,6 +4,7 @@ import { existsSync } from 'node:fs'
 import catalog from '../src/catalog.json' with { type: 'json' }
 import audioRejections from '../src/audio-rejections.json' with { type: 'json' }
 import { Game, generateQuestion, maxReplays, playableVariants } from '../src/game.ts'
+import { renderChoiceLabel } from '../src/choice-label.ts'
 
 test('20,000 draws preserve distinct approved voices and exactly one correct choice under both rules', () => {
   const positions = [0, 0, 0, 0]
@@ -92,6 +93,25 @@ test('word catalog has unique choices, existing files, and enough playable voice
     assert.equal(entry.variants, 6)
     for (let i = 0; i < entry.variants; i++) {
       assert.ok(existsSync(new URL(`../public/audio/${entry.id}-${i}.mp3`, import.meta.url)), `${entry.id}-${i}`)
+    }
+  }
+})
+
+test('choice labels use existing readings for all kanji and keep kana unannotated', () => {
+  assert.equal(renderChoiceLabel('学校', 'がっこう'), '<ruby>学校<rt>がっこう</rt></ruby>')
+  assert.equal(renderChoiceLabel('消しゴム', 'けしごむ'), '<ruby>消<rt>け</rt></ruby>しゴム')
+  assert.equal(renderChoiceLabel('お箸', 'おはし'), 'お<ruby>箸<rt>はし</rt></ruby>')
+  assert.equal(renderChoiceLabel('バス', 'ばす'), 'バス')
+  assert.equal(renderChoiceLabel('うさぎ', 'うさぎ'), 'うさぎ')
+  assert.equal(renderChoiceLabel('<&>', '<&>'), '&lt;&amp;&gt;')
+  assert.equal(renderChoiceLabel('学校', '<script>'), '学校')
+  for (const { label, reading } of catalog.words) {
+    const html = renderChoiceLabel(label, reading)
+    if (/\p{Script=Han}/u.test(label)) {
+      assert.match(html, /<ruby>\p{Script=Han}+<rt>[\p{Script=Hiragana}ー]+<\/rt><\/ruby>/u, label)
+      assert.equal(html.replace(/<rt>.*?<\/rt>|<\/?ruby>/g, ''), label)
+    } else {
+      assert.equal(html, label)
     }
   }
 })

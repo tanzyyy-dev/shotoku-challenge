@@ -2,7 +2,7 @@ import catalog from './catalog.json' with { type: 'json' }
 import audioRejections from './audio-rejections.json' with { type: 'json' }
 import audioApprovals from './audio-approvals.json' with { type: 'json' }
 
-export type Entry = { id: string; label: string; variants: number }
+export type Entry = { id: string; label: string; reading: string; variants: number }
 export type Track = { entry: Entry; variant: number }
 export type Question = { checkpoint: boolean; tracks: Track[]; choices: Entry[]; correct: Entry }
 export type Answer = { question: Question; choice: Entry }

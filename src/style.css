@@ -270,6 +270,8 @@ main:focus { outline: none; }
 .choice { color: var(--ink); background: #fff8e8; border: 1px solid #cdb99d; border-inline-start: 3px solid #9d7551; width: 100%; min-height: 57px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px; text-align: start; padding: 6px 16px; transition: background-color .18s, color .18s, transform .15s; }
 .choice span { font: 700 13px var(--serif); color: #80623e; }
 .choice strong { font: 700 clamp(16px, 1.75vw, 23px)/1.36 var(--serif); overflow-wrap: anywhere; }
+.choice ruby { ruby-position: over; }
+.choice rt { font-size: max(10px, .55em); font-weight: 600; line-height: 1; letter-spacing: 0; }
 .choice i { width: 9px; aspect-ratio: 1; border: 1px solid #9e8160; transform: rotate(45deg); }
 .choice:disabled { color: #594a3c; background: #f0e5d1; }
 .choice:hover:not(:disabled) { background: #f1ddbc; }

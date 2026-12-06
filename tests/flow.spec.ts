@@ -86,7 +86,11 @@ test('countdown, three synchronized words, streak ends on a miss, review, PNG an
     const answer = ids.findIndex(id => requested.includes(id) === (i === 1))
     expect(answer).toBeGreaterThanOrEqual(0)
     await options(page).nth(answer).click()
-    chosen.push(await options(page).nth(answer).locator('strong').innerText())
+    chosen.push(await options(page).nth(answer).locator('strong').evaluate(node => {
+      const copy = node.cloneNode(true) as HTMLElement
+      copy.querySelectorAll('rt').forEach(rt => rt.remove())
+      return copy.textContent!
+    }))
     await confirm(page).click()
   }
   await expect(page.getByRole('heading', { name: '答え合わせ' })).toBeVisible()
@@ -169,6 +173,20 @@ test('responsive stage and action targets stay usable across the specified viewp
     await page.getByRole('button', { name: 'オープニングを飛ばす' }).click()
     await start(page)
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+    for (const choice of await options(page).all()) {
+      const label = choice.locator('strong')
+      const base = await label.evaluate(node => {
+        const copy = node.cloneNode(true) as HTMLElement
+        copy.querySelectorAll('rt').forEach(rt => rt.remove())
+        return copy.textContent!
+      })
+      if (/\p{Script=Han}/u.test(base)) {
+        await expect(label.locator('ruby rt')).toBeVisible()
+        await expect(label.locator('ruby rt')).toHaveText(/^[\p{Script=Hiragana}ー]+$/u)
+      } else {
+        await expect(label.locator('ruby')).toHaveCount(0)
+      }
+    }
     for (const button of [play(page), options(page).first(), confirm(page)]) {
       expect((await button.boundingBox())!.height).toBeGreaterThanOrEqual(44)
     }
